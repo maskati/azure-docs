@@ -119,6 +119,7 @@
       - [Configure IP restriction](https://learn.microsoft.com/en-us/azure/web-application-firewall/afds/waf-front-door-configure-ip-restriction?toc=/azure/frontdoor/toc.json)
     - [Network security blog](https://techcommunity.microsoft.com/category/azure-network-security/blog/azurenetworksecurityblog)
   - Operational excellence
+    - [Reliability](https://learn.microsoft.com/azure/reliability/reliability-front-door?toc=/azure/frontdoor/toc.json)
     - [High availability implementation guide](https://learn.microsoft.com/en-us/azure/frontdoor/high-availability)
     - [Video on-demand and live streaming](https://learn.microsoft.com/en-us/azure/frontdoor/video-on-demand-live-streaming)
     - [WebSocket](https://learn.microsoft.com/en-us/azure/frontdoor/standard-premium/websocket)

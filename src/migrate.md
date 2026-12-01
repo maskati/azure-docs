@@ -61,6 +61,7 @@
       - [Inventory exports import preview](https://learn.microsoft.com/en-us/azure/migrate/how-to-import-inventory-exports-file-import)
       - [CSV import](https://learn.microsoft.com/en-us/azure/migrate/tutorial-discover-import)
       - [RVTools import](https://learn.microsoft.com/en-us/azure/migrate/tutorial-import-vmware-using-rvtools-xlsx)
+    - [Discover Oracle databases preview](https://learn.microsoft.com/en-us/azure/migrate/how-to-discover-oracle)
   - Explore inventory
     - [Discovered metadata](https://learn.microsoft.com/en-us/azure/migrate/discovered-metadata)
     - [Review discovered inventory](https://learn.microsoft.com/en-us/azure/migrate/how-to-review-discovered-inventory)
@@ -124,6 +125,11 @@
     - Wave planning
       - [Overview](https://learn.microsoft.com/en-us/azure/migrate/wave-plan-overview)
       - [Configure a wave plan](https://learn.microsoft.com/en-us/azure/migrate/how-to-configure-wave-plan)
+    - Oracle databases preview
+      - [Oracle migration overview](https://learn.microsoft.com/en-us/azure/migrate/concepts-oracle-migration)
+      - [Create an Oracle assessment](https://learn.microsoft.com/en-us/azure/migrate/tutorial-assess-oracle)
+      - [Review an Oracle assessment](https://learn.microsoft.com/en-us/azure/migrate/tutorial-review-oracle-report)
+      - [Assessment rules for Oracle](https://learn.microsoft.com/en-us/azure/migrate/assessment-rules-for-oracle)
   - Execute migrations
     - [Overview of migration execution](https://learn.microsoft.com/en-us/azure/migrate/migration-execution-overview)
     - Execute migrations using waves
@@ -240,6 +246,7 @@
     - [Software and Insights](https://learn.microsoft.com/en-us/azure/migrate/software-insights-faq.yml)
     - [Assessment](https://learn.microsoft.com/en-us/azure/migrate/common-questions-discovery-assessment)
     - [Business case](https://learn.microsoft.com/en-us/azure/migrate/common-questions-business-case)
+    - [Oracle preview](https://learn.microsoft.com/en-us/azure/migrate/common-questions-oracle)
     - [Wave planning](https://learn.microsoft.com/en-us/azure/migrate/common-questions-wave-planning)
     - [Migration and modernization tool](https://learn.microsoft.com/en-us/azure/migrate/common-questions-server-migration)
     - [Responsible AI FAQ for Azure Catalyst agent](https://learn.microsoft.com/en-us/azure/migrate/common-questions-azure-copilot-migration-agent)
