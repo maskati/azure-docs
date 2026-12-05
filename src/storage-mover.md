@@ -6,6 +6,7 @@
     - [Cloud migration basics](https://learn.microsoft.com/en-us/azure/storage-mover/migration-basics)
     - [Resource hierarchy](https://learn.microsoft.com/en-us/azure/storage-mover/resource-hierarchy)
     - [Migration costs](https://learn.microsoft.com/en-us/azure/storage-mover/billing)
+    - [Data residency](https://learn.microsoft.com/en-us/azure/storage-mover/data-residency)
   - On-premises to Azure
     - Assess and plan
       - [Planning for a deployment](https://learn.microsoft.com/en-us/azure/storage-mover/deployment-planning)
