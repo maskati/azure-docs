@@ -12,6 +12,7 @@
 [Azure App Testing documentation](./app-testing.md)
 [Azure Application Gateway documentation](./application-gateway.md)
 [Artifact Signing](./artifact-signing.md)
+[Azure Artifact Validation Service documentation](./artifact-validation.md)
 [Azure Automanage](./automanage.md)
 [Azure Automation documentation](./automation.md)
 [Azure App Configuration documentation](./azure-app-configuration.md)
