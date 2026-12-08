@@ -293,6 +293,7 @@
       - [Troubleshoot Resource Provider errors](https://learn.microsoft.com/en-us/azure/azure-netapp-files/azure-netapp-files-troubleshoot-resource-provider-errors)
       - [Troubleshoot user access on LDAP volumes](https://learn.microsoft.com/en-us/azure/azure-netapp-files/troubleshoot-user-access-ldap)
       - [Troubleshoot file locks](https://learn.microsoft.com/en-us/azure/azure-netapp-files/troubleshoot-file-locks)
+      - [Troubleshoot SMB 3.0 domain controller connections](https://learn.microsoft.com/en-us/azure/azure-netapp-files/troubleshoot-smb-domain-controller-connections)
       - [Troubleshoot asynchronous directory deletion](https://learn.microsoft.com/en-us/azure/azure-netapp-files/troubleshoot-asynchronous-directory-deletion)
       - [Troubleshoot Microsoft Entra Kerberos authentication](https://learn.microsoft.com/en-us/azure/azure-netapp-files/troubleshoot-entra-kerberos-authentication)
       - [Troubleshoot SMB authentication and CIFS password reset failures](https://learn.microsoft.com/en-us/azure/azure-netapp-files/troubleshoot-authentication-password-reset-failure)
