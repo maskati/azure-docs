@@ -68,6 +68,7 @@
         - [Manage subscription policies](https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/manage-azure-subscription-policy)
         - [Filter and view subscriptions](https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/filter-view-subscriptions)
         - [Data transfer fees](https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/data-transfer-fees)
+        - [Manage Microsoft 365 subscriptions in the Azure portal](https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/manage-office-subscriptions-azure-portal)
       - Transfer billing products
         - [Azure billing product transfers](https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/subscription-transfer)
         - [Transfer MOSP subscription ownership](https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/billing-subscription-transfer)

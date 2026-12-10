@@ -26,6 +26,7 @@
     - [IP anycast](https://learn.microsoft.com/en-us/azure/route-server/anycast)
     - [Roles and permissions](https://learn.microsoft.com/en-us/azure/route-server/roles-permissions)
     - [About route maps](https://learn.microsoft.com/en-us/azure/route-server/route-maps-about)
+    - [About Integrated NVA](https://learn.microsoft.com/en-us/azure/route-server/about-integrated-network-virtual-appliances)
   - How-to guides
     - [Configure and manage Route Server](https://learn.microsoft.com/en-us/azure/route-server/configure-route-server)
     - [Enable IPv4/IPv6 dual-stack preview](https://learn.microsoft.com/en-us/azure/route-server/enable-route-server-dual-stack)
