@@ -230,6 +230,7 @@
     - [Isolate network traffic tutorial](https://learn.microsoft.com/en-us/azure/app-service/tutorial-networking-isolate-vnet)
     - [Disable basic auth](https://learn.microsoft.com/en-us/azure/app-service/configure-basic-auth-disable)
     - Security
+      - [Linked resource authorization requirements](https://learn.microsoft.com/en-us/azure/app-service/linked-resource-authorization)
       - [Encrypt site data](https://learn.microsoft.com/en-us/azure/app-service/configure-encrypt-at-rest-using-cmk)
       - [About OS and runtime patching](https://learn.microsoft.com/en-us/azure/app-service/overview-patch-os-runtime)
       - [About name resolution DNS](https://learn.microsoft.com/en-us/azure/app-service/overview-name-resolution)

@@ -255,7 +255,15 @@
     - [Azure PowerShell](https://learn.microsoft.com/powershell/module/az.migrate/)
     - [Azure Policy built-ins](https://learn.microsoft.com/en-us/azure/migrate/policy-reference)
     - [Azure Migration Hub](https://learn.microsoft.com/azure/migration/)
-    - [Wave migration reference](https://learn.microsoft.com/en-us/azure/migrate/reference-wave-migrations)
+    - Wave migration and method references
+      - [Wave migrations platform](https://learn.microsoft.com/en-us/azure/migrate/reference-wave-migrations)
+      - [Custom script](https://learn.microsoft.com/en-us/azure/migrate/azure-catalyst-common-script-1-0)
+      - [VMware VM agentless rehost](https://learn.microsoft.com/en-us/azure/migrate/azure-catalyst-virtual-machine-rehost-agentless-2-1)
+      - [Hyper-V VM rehost](https://learn.microsoft.com/en-us/azure/migrate/azure-catalyst-virtual-machine-rehost-hyperv-1-1)
+      - [Agent-based VM rehost](https://learn.microsoft.com/en-us/azure/migrate/azure-catalyst-server-rehost-agent-based-1-1)
+      - [VM redeploy](https://learn.microsoft.com/en-us/azure/migrate/azure-catalyst-server-redeploy-1-0)
+      - [Fileshare using Storage Mover](https://learn.microsoft.com/en-us/azure/migrate/storagemover-fileshare-to-azure-files-2-0)
+      - [SQL Server user databases to SQL Managed Instance](https://learn.microsoft.com/en-us/azure/migrate/azure-catalyst-sql-server-user-database-to-sql-managed-instance-3-0)
   - Resources
     - [Migration in the Cloud Adoption Framework](https://learn.microsoft.com/azure/cloud-adoption-framework/migrate/)
     - [Contoso migration examples](https://learn.microsoft.com/azure/cloud-adoption-framework/migrate/azure-best-practices/contoso-migration-overview)
