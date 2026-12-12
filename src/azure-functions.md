@@ -9,127 +9,49 @@
     - [Durable Functions](https://learn.microsoft.com/en-us/azure/durable-task/durable-functions/durable-functions-overview)
     - [Serverless comparison](https://learn.microsoft.com/en-us/azure/azure-functions/functions-compare-logic-apps-ms-flow-webjobs)
     - [Hosting plan options](https://learn.microsoft.com/en-us/azure/azure-functions/functions-scale)
-  - Quickstarts
+  - Get started
     - Scenarios
-      - [Scalable web API](https://learn.microsoft.com/en-us/azure/azure-functions/create-first-function-azure-developer-cli)
-      - [Process file uploads](https://learn.microsoft.com/en-us/azure/azure-functions/scenario-blob-storage-events)
+      - [Quickstart: Scalable web API](https://learn.microsoft.com/en-us/azure/azure-functions/create-first-function-azure-developer-cli)
+      - [Quickstart: Process file uploads](https://learn.microsoft.com/en-us/azure/azure-functions/scenario-blob-storage-events)
       - AI tools and MCP
-        - [Event-driven AI-enabled app](https://learn.microsoft.com/en-us/azure/azure-functions/scenario-hosted-skills)
-        - [Custom remote MCP server](https://learn.microsoft.com/en-us/azure/azure-functions/scenario-custom-remote-mcp-server)
-        - [MCP Apps](https://learn.microsoft.com/en-us/azure/azure-functions/scenario-mcp-apps)
-        - [Host MCP server using SDKs](https://learn.microsoft.com/en-us/azure/azure-functions/scenario-host-mcp-server-sdks)
+        - [Quickstart: Event-driven AI-enabled app](https://learn.microsoft.com/en-us/azure/azure-functions/scenario-hosted-skills)
+        - [Quickstart: Custom remote MCP server](https://learn.microsoft.com/en-us/azure/azure-functions/scenario-custom-remote-mcp-server)
+        - [Quickstart: MCP Apps](https://learn.microsoft.com/en-us/azure/azure-functions/scenario-mcp-apps)
+        - [Quickstart: Host MCP server using SDKs](https://learn.microsoft.com/en-us/azure/azure-functions/scenario-host-mcp-server-sdks)
       - Respond to database changes
-        - [Azure Cosmos DB NoSQL](https://learn.microsoft.com/en-us/azure/azure-functions/scenario-database-changes-azure-cosmosdb)
-        - [Azure SQL](https://learn.microsoft.com/en-us/azure/azure-functions/scenario-database-changes-azure-sqldb)
-      - [Run scheduled tasks](https://learn.microsoft.com/en-us/azure/azure-functions/scenario-scheduled-tasks)
-      - [Process real-time events](https://learn.microsoft.com/en-us/azure/azure-functions/scenario-real-time-events-processing)
-      - [Build a serverless workflow](https://learn.microsoft.com/en-us/azure/azure-functions/scenario-build-serverless-workflow)
-      - [Migrate Linux apps to Flex Consumption using Copilot](https://learn.microsoft.com/en-us/azure/azure-functions/migration/scenario-migrate-linux-consumption-to-flex)
+        - [Quickstart: Azure Cosmos DB NoSQL](https://learn.microsoft.com/en-us/azure/azure-functions/scenario-database-changes-azure-cosmosdb)
+        - [Quickstart: Azure SQL](https://learn.microsoft.com/en-us/azure/azure-functions/scenario-database-changes-azure-sqldb)
+      - [Quickstart: Run scheduled tasks](https://learn.microsoft.com/en-us/azure/azure-functions/scenario-scheduled-tasks)
+      - [Quickstart: Process real-time events](https://learn.microsoft.com/en-us/azure/azure-functions/scenario-real-time-events-processing)
+      - [Quickstart: Build a serverless workflow](https://learn.microsoft.com/en-us/azure/azure-functions/scenario-build-serverless-workflow)
+      - [Quickstart: Migrate Linux apps to Flex Consumption using Copilot](https://learn.microsoft.com/en-us/azure/azure-functions/migration/scenario-migrate-linux-consumption-to-flex)
     - Developer tools
-      - [Azure Developer CLI](https://learn.microsoft.com/en-us/azure/azure-functions/create-first-function-azure-developer-cli)
-      - [Command line tools](https://learn.microsoft.com/en-us/azure/azure-functions/how-to-create-function-azure-cli)
-      - [Visual Studio Code](https://learn.microsoft.com/en-us/azure/azure-functions/how-to-create-function-vs-code)
-      - [Visual Studio](https://learn.microsoft.com/en-us/azure/azure-functions/functions-create-your-first-function-visual-studio)
+      - [Quickstart: Azure Developer CLI](https://learn.microsoft.com/en-us/azure/azure-functions/create-first-function-azure-developer-cli)
+      - [Quickstart: Command line tools](https://learn.microsoft.com/en-us/azure/azure-functions/how-to-create-function-azure-cli)
+      - [Quickstart: Visual Studio Code](https://learn.microsoft.com/en-us/azure/azure-functions/how-to-create-function-vs-code)
+      - [Quickstart: Visual Studio](https://learn.microsoft.com/en-us/azure/azure-functions/functions-create-your-first-function-visual-studio)
       - Other
-        - [Eclipse](https://learn.microsoft.com/en-us/azure/azure-functions/functions-create-maven-eclipse)
-        - [Gradle](https://learn.microsoft.com/en-us/azure/azure-functions/functions-create-first-java-gradle)
-        - [IntelliJ IDEA](https://learn.microsoft.com/en-us/azure/azure-functions/functions-create-maven-intellij)
-        - [Quarkus](https://learn.microsoft.com/en-us/azure/azure-functions/functions-create-first-quarkus)
+        - [Quickstart: Eclipse](https://learn.microsoft.com/en-us/azure/azure-functions/functions-create-maven-eclipse)
+        - [Quickstart: Gradle](https://learn.microsoft.com/en-us/azure/azure-functions/functions-create-first-java-gradle)
+        - [Quickstart: IntelliJ IDEA](https://learn.microsoft.com/en-us/azure/azure-functions/functions-create-maven-intellij)
+        - [Quickstart: Quarkus](https://learn.microsoft.com/en-us/azure/azure-functions/functions-create-first-quarkus)
         - [Spring Cloud](https://learn.microsoft.com/azure/developer/java/spring-framework/getting-started-with-spring-cloud-function-in-azure?toc=/azure/azure-functions/toc.json&bc=/azure/azure-functions/breadcrumb/toc.json)
     - Resource Manager
-      - [Bicep](https://learn.microsoft.com/en-us/azure/azure-functions/functions-create-first-function-bicep)
-      - [ARM template](https://learn.microsoft.com/en-us/azure/azure-functions/functions-create-first-function-resource-manager)
-      - [Terraform](https://learn.microsoft.com/en-us/azure/azure-functions/functions-create-first-function-terraform)
-    - Connect to services
-      - Storage
-        - [Visual Studio](https://learn.microsoft.com/en-us/azure/azure-functions/functions-add-output-binding-storage-queue-vs)
-        - [Visual Studio Code](https://learn.microsoft.com/en-us/azure/azure-functions/functions-add-output-binding-storage-queue-vs-code)
-        - [Command line](https://learn.microsoft.com/en-us/azure/azure-functions/functions-add-output-binding-storage-queue-cli)
-      - Databases
-        - [Azure Cosmos DB](https://learn.microsoft.com/en-us/azure/azure-functions/functions-add-output-binding-cosmos-db-vs-code)
-        - [Azure SQL Database](https://learn.microsoft.com/en-us/azure/azure-functions/functions-add-output-binding-azure-sql-vs-code)
-  - Tutorials
-    - [Functions with Logic Apps](https://learn.microsoft.com/en-us/azure/azure-functions/functions-twitter-email)
-    - [Host MCP servers for AI-enabled functions](https://learn.microsoft.com/en-us/azure/azure-functions/functions-mcp-tutorial)
-    - [Develop Python functions with VS Code](https://learn.microsoft.com/en-us/azure/azure-functions/create-first-function-vs-code-python)
-    - [Create serverless APIs using Visual Studio](https://learn.microsoft.com/en-us/azure/azure-functions/openapi-apim-integrate-visual-studio)
-    - [OpenTelemetry distributed tracing](https://learn.microsoft.com/en-us/azure/azure-functions/monitor-functions-opentelemetry-distributed-tracing)
-    - Networking
-      - [Connect to a Virtual Network](https://learn.microsoft.com/en-us/azure/azure-functions/functions-create-vnet)
-      - [Establish private site access](https://learn.microsoft.com/en-us/azure/azure-functions/functions-create-private-site-access)
-      - [Use an outbound NAT gateway](https://learn.microsoft.com/en-us/azure/azure-functions/functions-how-to-use-nat-gateway)
-    - [Access Azure SQL with managed identity](https://learn.microsoft.com/en-us/azure/azure-functions/functions-identity-access-azure-sql-with-managed-identity)
-    - [Low-latency Blob trigger using Event Grid](https://learn.microsoft.com/en-us/azure/azure-functions/functions-event-grid-blob-trigger)
-    - [Image resize with Event Grid](https://learn.microsoft.com/en-us/azure/event-grid/resize-images-on-storage-blob-upload-event?toc=/azure/azure-functions/toc.json&bc=/azure/azure-functions/breadcrumb/toc.json)
-    - [Create a serverless web app](https://learn.microsoft.com/training/modules/automatic-update-of-a-webapp-using-azure-functions-and-signalr/)
-    - Data + AI
-      - [Machine learning with TensorFlow](https://learn.microsoft.com/en-us/azure/azure-functions/functions-machine-learning-tensorflow)
-      - [Image classification with PyTorch](https://learn.microsoft.com/en-us/azure/azure-functions/machine-learning-pytorch)
-    - [Functions on IoT Edge device](https://learn.microsoft.com/en-us/azure/iot-edge/tutorial-deploy-function?toc=/azure/azure-functions/toc.json&bc=/azure/azure-functions/breadcrumb/toc.json)
-    - Azure Files storage mounts
-      - [Process images with FFmpeg on a mounted share](https://learn.microsoft.com/en-us/azure/azure-functions/tutorial-ffmpeg-processing-azure-files)
-      - [Durable text analysis on a mounted share](https://learn.microsoft.com/en-us/azure/durable-task/durable-functions/tutorial-durable-text-analysis-azure-files?toc=/azure/azure-functions/toc.json&bc=/azure/azure-functions/breadcrumb/toc.json)
-    - [Java with Azure Cosmos DB and Event Hubs](https://learn.microsoft.com/en-us/azure/azure-functions/functions-event-hub-cosmos-db)
+      - [Quickstart: Bicep](https://learn.microsoft.com/en-us/azure/azure-functions/functions-create-first-function-bicep)
+      - [Quickstart: ARM template](https://learn.microsoft.com/en-us/azure/azure-functions/functions-create-first-function-resource-manager)
+      - [Quickstart: Terraform](https://learn.microsoft.com/en-us/azure/azure-functions/functions-create-first-function-terraform)
   - Samples
     - [Azure Functions Samples in Github](https://github.com/search?q=topic%3Aazure-functions+org%3AAzure-Samples+fork%3Atrue&type=repositories)
     - Azure Samples
       - [C#](https://learn.microsoft.com/samples/browse/?products=azure-functions&languages=csharp)
       - [Java](https://learn.microsoft.com/samples/browse/?products=azure-functions&languages=java)
       - [JavaScript](https://learn.microsoft.com/samples/browse/?products=azure-functions&languages=javascript)
-      - [PowerShell](https://learn.microsoft.com/samples/browse/?products=azure-functions&languages=azurepowershell)
+      - [PowerShell](https://learn.microsoft.com/samples/browse/?products=azure-functions&languages=powershell)
       - [Python](https://learn.microsoft.com/samples/browse/?products=azure-functions&languages=python)
       - [TypeScript](https://learn.microsoft.com/samples/browse/?products=azure-functions&languages=typescript)
     - [Azure CLI](https://learn.microsoft.com/en-us/azure/azure-functions/functions-cli-samples)
     - [Azure PowerShell](https://learn.microsoft.com/en-us/azure/azure-functions/create-resources-azure-powershell)
-  - Concepts
-    - Best practices
-      - [General best practices](https://learn.microsoft.com/en-us/azure/azure-functions/functions-best-practices)
-      - [Performance and reliability](https://learn.microsoft.com/en-us/azure/azure-functions/performance-reliability)
-      - [Manage connections](https://learn.microsoft.com/en-us/azure/azure-functions/manage-connections)
-      - [Storage considerations](https://learn.microsoft.com/en-us/azure/azure-functions/storage-considerations)
-      - [Error handling and function retries](https://learn.microsoft.com/en-us/azure/azure-functions/functions-bindings-error-pages)
-      - [Security](https://learn.microsoft.com/en-us/azure/azure-functions/security-concepts)
-    - [Compare runtime versions](https://learn.microsoft.com/en-us/azure/azure-functions/functions-versions)
-    - Hosting and scale
-      - [Flex Consumption plan](https://learn.microsoft.com/en-us/azure/azure-functions/flex-consumption-plan)
-      - [OS-level dependencies via containers](https://learn.microsoft.com/en-us/azure/azure-functions/flex-consumption-os-level-dependencies)
-      - [Premium plan](https://learn.microsoft.com/en-us/azure/azure-functions/functions-premium-plan)
-      - [Dedicated plan](https://learn.microsoft.com/en-us/azure/azure-functions/dedicated-plan)
-      - Container hosting
-        - [Containerized functions](https://learn.microsoft.com/en-us/azure/azure-functions/container-concepts)
-        - [Azure Container Apps hosting](https://learn.microsoft.com/en-us/azure/azure-functions/functions-container-apps-hosting)
-      - [Consumption plan legacy](https://learn.microsoft.com/en-us/azure/azure-functions/consumption-plan)
-      - [Host MCP servers](https://learn.microsoft.com/en-us/azure/azure-functions/self-hosted-mcp-servers)
-    - Deployment
-      - [Deployment options](https://learn.microsoft.com/en-us/azure/azure-functions/functions-deployment-technologies)
-      - [Flex Consumption update strategies](https://learn.microsoft.com/en-us/azure/azure-functions/flex-consumption-site-updates)
-    - Events and messaging
-      - [Connect to services](https://learn.microsoft.com/en-us/azure/azure-functions/event-messaging-bindings)
-      - [Event-driven scaling](https://learn.microsoft.com/en-us/azure/azure-functions/event-driven-scaling)
-      - [Target-based scaling](https://learn.microsoft.com/en-us/azure/azure-functions/functions-target-based-scaling)
-      - [Reliable event processing](https://learn.microsoft.com/en-us/azure/azure-functions/functions-reliable-event-processing)
-      - [Concurrency](https://learn.microsoft.com/en-us/azure/azure-functions/functions-concurrency)
-      - [Designing for identical input](https://learn.microsoft.com/en-us/azure/azure-functions/functions-idempotent)
-    - Triggers and bindings
-      - [About triggers and bindings](https://learn.microsoft.com/en-us/azure/azure-functions/functions-triggers-bindings)
-      - [Register binding extensions](https://learn.microsoft.com/en-us/azure/azure-functions/functions-bindings-register)
-      - [Extension bundles](https://learn.microsoft.com/en-us/azure/azure-functions/extension-bundles)
-      - [Binding expression patterns](https://learn.microsoft.com/en-us/azure/azure-functions/functions-bindings-expressions-patterns)
-      - [Handle binding errors](https://learn.microsoft.com/en-us/azure/azure-functions/functions-bindings-errors)
-    - [Managed connectors](https://learn.microsoft.com/en-us/azure/azure-functions/functions-connectors-overview)
-    - Security
-      - [Security overview](https://learn.microsoft.com/en-us/azure/azure-functions/security-concepts)
-      - [Security baseline](https://learn.microsoft.com/security/benchmark/azure/baselines/functions-security-baseline?toc=/azure/azure-functions/toc.json&bc=/azure/azure-functions/breadcrumb/toc.json)
-    - Reliability
-      - [Availability zones and disaster recovery](https://learn.microsoft.com/azure/reliability/reliability-functions?toc=/azure/azure-functions/toc.json&bc=/azure/azure-functions/breadcrumb/toc.json)
-      - [Zone redundancy](https://learn.microsoft.com/en-us/azure/azure-functions/functions-zone-redundancy)
-      - [Migrate to a zone-redundant plan](https://learn.microsoft.com/azure/reliability/migrate-functions?toc=%2fazure%2fazure-functions%2ftoc.json)
-    - [Diagnostics](https://learn.microsoft.com/en-us/azure/azure-functions/functions-diagnostics)
-    - [Consumption plan costs](https://learn.microsoft.com/en-us/azure/azure-functions/functions-consumption-costs)
-    - [Networking options](https://learn.microsoft.com/en-us/azure/azure-functions/functions-networking-options)
-    - [IP addresses](https://learn.microsoft.com/en-us/azure/azure-functions/ip-addresses)
-    - [Custom handlers](https://learn.microsoft.com/en-us/azure/azure-functions/functions-custom-handlers)
-  - Languages
+  - Develop and build
     - [Supported languages](https://learn.microsoft.com/en-us/azure/azure-functions/supported-languages)
     - C#
       - [Isolated worker model](https://learn.microsoft.com/en-us/azure/azure-functions/dotnet-isolated-process-guide)
@@ -159,7 +81,8 @@
         - [Memory profiling](https://learn.microsoft.com/en-us/azure/azure-functions/python-memory-profiler-reference)
       - [Python SDK API reference](https://learn.microsoft.com/python/api/azure-functions/azure.functions)
     - [Go](https://learn.microsoft.com/en-us/azure/azure-functions/functions-reference-go)
-  - How-to guides
+    - [Compare runtime versions](https://learn.microsoft.com/en-us/azure/azure-functions/functions-versions)
+    - [Custom handlers](https://learn.microsoft.com/en-us/azure/azure-functions/functions-custom-handlers)
     - Develop
       - [Developer guide](https://learn.microsoft.com/en-us/azure/azure-functions/functions-reference)
       - Local development
@@ -171,27 +94,27 @@
       - Create a function app
         - [Infrastructure as code](https://learn.microsoft.com/en-us/azure/azure-functions/functions-infrastructure-as-code)
         - [Azure portal](https://learn.microsoft.com/en-us/azure/azure-functions/functions-create-function-app-portal)
-        - [Azure CLI](https://learn.microsoft.com/en-us/azure/azure-functions/how-to-create-function-azure-cli)
+        - [Quickstart: Azure CLI](https://learn.microsoft.com/en-us/azure/azure-functions/how-to-create-function-azure-cli)
       - Create functions
         - HTTP trigger
           - [Azure portal](https://learn.microsoft.com/en-us/azure/azure-functions/functions-create-http-endpoint)
           - [HTTP streams TypeScript/JavaScript](https://learn.microsoft.com/en-us/azure/azure-functions/node-http-stream)
-          - [Kotlin using IntelliJ](https://learn.microsoft.com/en-us/azure/azure-functions/functions-create-maven-kotlin-intellij)
-          - [Linux container Premium](https://learn.microsoft.com/en-us/azure/azure-functions/functions-deploy-container)
+          - [Quickstart: Kotlin using IntelliJ](https://learn.microsoft.com/en-us/azure/azure-functions/functions-create-maven-kotlin-intellij)
+          - [Quickstart: Linux container Premium](https://learn.microsoft.com/en-us/azure/azure-functions/functions-deploy-container)
         - [Blob storage trigger](https://learn.microsoft.com/en-us/azure/azure-functions/functions-create-storage-blob-triggered-function)
         - [Queue storage trigger](https://learn.microsoft.com/en-us/azure/azure-functions/functions-create-storage-queue-triggered-function)
         - [Timer trigger](https://learn.microsoft.com/en-us/azure/azure-functions/functions-create-scheduled-function)
       - Connect to services
         - [How to connect to services](https://learn.microsoft.com/en-us/azure/azure-functions/add-bindings-existing-function)
-        - [Azure Cosmos DB - portal](https://learn.microsoft.com/en-us/azure/azure-functions/functions-integrate-store-unstructured-data-cosmosdb)
+        - [Quickstart: Azure Cosmos DB - portal](https://learn.microsoft.com/en-us/azure/azure-functions/functions-integrate-store-unstructured-data-cosmosdb)
         - Storage
           - [Azure portal](https://learn.microsoft.com/en-us/azure/azure-functions/functions-integrate-storage-queue-output-binding)
-          - [Visual Studio Code](https://learn.microsoft.com/en-us/azure/azure-functions/functions-add-output-binding-storage-queue-vs-code)
-          - [Visual Studio](https://learn.microsoft.com/en-us/azure/azure-functions/functions-add-output-binding-storage-queue-vs)
-          - [Command line](https://learn.microsoft.com/en-us/azure/azure-functions/functions-add-output-binding-storage-queue-cli)
+          - [Quickstart: Visual Studio Code](https://learn.microsoft.com/en-us/azure/azure-functions/functions-add-output-binding-storage-queue-vs-code)
+          - [Quickstart: Visual Studio](https://learn.microsoft.com/en-us/azure/azure-functions/functions-add-output-binding-storage-queue-vs)
+          - [Quickstart: Command line](https://learn.microsoft.com/en-us/azure/azure-functions/functions-add-output-binding-storage-queue-cli)
       - Debug
         - [Debug local PowerShell functions](https://learn.microsoft.com/en-us/azure/azure-functions/functions-debug-powershell-local)
-        - [Debug Event Grid trigger locally](https://learn.microsoft.com/en-us/azure/azure-functions/functions-debug-event-grid-trigger-local)
+        - [Tutorial: Debug Event Grid trigger locally](https://learn.microsoft.com/en-us/azure/azure-functions/functions-debug-event-grid-trigger-local)
       - [Load testing](https://learn.microsoft.com/en-us/azure/app-testing/load-testing/how-to-create-load-test-function-app?toc=/azure/azure-functions/toc.json&bc=/azure/azure-functions/breadcrumb/toc.json)
       - [Dependency injection](https://learn.microsoft.com/en-us/azure/azure-functions/functions-dotnet-dependency-injection)
       - [Manage connections](https://learn.microsoft.com/en-us/azure/azure-functions/manage-connections)
@@ -199,22 +122,126 @@
       - [Manually run a non HTTP-triggered function](https://learn.microsoft.com/en-us/azure/azure-functions/functions-manually-run-non-http)
       - [Bring dependencies to function apps](https://learn.microsoft.com/en-us/azure/azure-functions/bring-dependency-to-functions)
       - [Develop Python worker extensions](https://learn.microsoft.com/en-us/azure/azure-functions/develop-python-worker-extensions)
+    - Best practices
+      - [General best practices](https://learn.microsoft.com/en-us/azure/azure-functions/functions-best-practices)
+      - [Performance and reliability](https://learn.microsoft.com/en-us/azure/azure-functions/performance-reliability)
+      - [Manage connections](https://learn.microsoft.com/en-us/azure/azure-functions/manage-connections)
+      - [Storage considerations](https://learn.microsoft.com/en-us/azure/azure-functions/storage-considerations)
+      - [Error handling and function retries](https://learn.microsoft.com/en-us/azure/azure-functions/functions-bindings-error-pages)
+      - [Security](https://learn.microsoft.com/en-us/azure/azure-functions/security-concepts)
+    - [Quickstart: Develop Python functions with VS Code](https://learn.microsoft.com/en-us/azure/azure-functions/create-first-function-vs-code-python)
+    - [Tutorial: Functions on IoT Edge device](https://learn.microsoft.com/en-us/azure/iot-edge/tutorial-deploy-function?toc=/azure/azure-functions/toc.json&bc=/azure/azure-functions/breadcrumb/toc.json)
+  - Triggers and integrations
+    - Triggers and bindings
+      - [About triggers and bindings](https://learn.microsoft.com/en-us/azure/azure-functions/functions-triggers-bindings)
+      - [Register binding extensions](https://learn.microsoft.com/en-us/azure/azure-functions/functions-bindings-register)
+      - [Extension bundles](https://learn.microsoft.com/en-us/azure/azure-functions/extension-bundles)
+      - [Binding expression patterns](https://learn.microsoft.com/en-us/azure/azure-functions/functions-bindings-expressions-patterns)
+      - [Handle binding errors](https://learn.microsoft.com/en-us/azure/azure-functions/functions-bindings-errors)
+    - Events and messaging
+      - [Connect to services](https://learn.microsoft.com/en-us/azure/azure-functions/event-messaging-bindings)
+      - [Event-driven scaling](https://learn.microsoft.com/en-us/azure/azure-functions/event-driven-scaling)
+      - [Target-based scaling](https://learn.microsoft.com/en-us/azure/azure-functions/functions-target-based-scaling)
+      - [Reliable event processing](https://learn.microsoft.com/en-us/azure/azure-functions/functions-reliable-event-processing)
+      - [Concurrency](https://learn.microsoft.com/en-us/azure/azure-functions/functions-concurrency)
+      - [Designing for identical input](https://learn.microsoft.com/en-us/azure/azure-functions/functions-idempotent)
+    - [Managed connectors](https://learn.microsoft.com/en-us/azure/azure-functions/functions-connectors-overview)
+    - Connect to services
+      - Storage
+        - [Quickstart: Visual Studio](https://learn.microsoft.com/en-us/azure/azure-functions/functions-add-output-binding-storage-queue-vs)
+        - [Quickstart: Visual Studio Code](https://learn.microsoft.com/en-us/azure/azure-functions/functions-add-output-binding-storage-queue-vs-code)
+        - [Quickstart: Command line](https://learn.microsoft.com/en-us/azure/azure-functions/functions-add-output-binding-storage-queue-cli)
+      - Databases
+        - [Quickstart: Azure Cosmos DB](https://learn.microsoft.com/en-us/azure/azure-functions/functions-add-output-binding-cosmos-db-vs-code)
+        - [Quickstart: Azure SQL Database](https://learn.microsoft.com/en-us/azure/azure-functions/functions-add-output-binding-azure-sql-vs-code)
+    - Integrate
+      - Connect to services
+        - [Quickstart: Azure Cosmos DB - portal](https://learn.microsoft.com/en-us/azure/azure-functions/functions-integrate-store-unstructured-data-cosmosdb)
+        - Storage
+          - [Azure portal](https://learn.microsoft.com/en-us/azure/azure-functions/functions-integrate-storage-queue-output-binding)
+          - [Quickstart: Visual Studio Code](https://learn.microsoft.com/en-us/azure/azure-functions/functions-add-output-binding-storage-queue-vs-code)
+          - [Quickstart: Visual Studio](https://learn.microsoft.com/en-us/azure/azure-functions/functions-add-output-binding-storage-queue-vs)
+          - [Quickstart: Python](https://learn.microsoft.com/en-us/azure/azure-functions/functions-add-output-binding-storage-queue-cli?pivots=programming-language-python)
+        - SignalR
+          - [Quickstart: C#](https://learn.microsoft.com/en-us/azure/azure-signalr/signalr-quickstart-azure-functions-csharp?toc=/azure/azure-functions/toc.json&bc=/azure/azure-functions/breadcrumb/toc.json)
+          - [Quickstart: Java](https://learn.microsoft.com/en-us/azure/azure-signalr/signalr-quickstart-azure-functions-java?toc=/azure/azure-functions/toc.json&bc=/azure/azure-functions/breadcrumb/toc.json)
+          - [Quickstart: JavaScript](https://learn.microsoft.com/en-us/azure/azure-signalr/signalr-quickstart-azure-functions-javascript?toc=/azure/azure-functions/toc.json&bc=/azure/azure-functions/breadcrumb/toc.json)
+          - [Quickstart: Python](https://learn.microsoft.com/en-us/azure/azure-signalr/signalr-quickstart-azure-functions-python?toc=/azure/azure-functions/toc.json&bc=/azure/azure-functions/breadcrumb/toc.json)
+        - [Tutorial: Web PubSub](https://learn.microsoft.com/en-us/azure/azure-web-pubsub/tutorial-serverless-notification?toc=/azure/azure-functions/toc.json&bc=/azure/azure-functions/breadcrumb/toc.json)
+        - [Work with Event Grid](https://learn.microsoft.com/en-us/azure/azure-functions/event-grid-how-tos)
+      - [Tutorial: Connect to a virtual Network](https://learn.microsoft.com/en-us/azure/azure-functions/functions-create-vnet)
+      - Create OpenAPI definitions
+        - [API Management integration portal](https://learn.microsoft.com/en-us/azure/azure-functions/functions-openapi-definition)
+        - [Tutorial: Visual Studio with API Management C#](https://learn.microsoft.com/en-us/azure/azure-functions/openapi-apim-integrate-visual-studio)
+      - [Use a managed identity](https://learn.microsoft.com/en-us/azure/app-service/overview-managed-identity?toc=/azure/azure-functions/toc.json&bc=/azure/azure-functions/breadcrumb/toc.json)
+      - [Manage on-premises resources](https://learn.microsoft.com/en-us/azure/azure-functions/functions-hybrid-powershell)
+    - [Tutorial: Functions with Logic Apps](https://learn.microsoft.com/en-us/azure/azure-functions/functions-twitter-email)
+    - [Tutorial: Create serverless APIs using Visual Studio](https://learn.microsoft.com/en-us/azure/azure-functions/openapi-apim-integrate-visual-studio)
+    - [Tutorial: Low-latency Blob trigger using Event Grid](https://learn.microsoft.com/en-us/azure/azure-functions/functions-event-grid-blob-trigger)
+    - [Quickstart: Image resize with Event Grid](https://learn.microsoft.com/en-us/azure/event-grid/resize-images-on-storage-blob-upload-event?toc=/azure/azure-functions/toc.json&bc=/azure/azure-functions/breadcrumb/toc.json)
+    - [Create a serverless web app](https://learn.microsoft.com/training/modules/automatic-update-of-a-webapp-using-azure-functions-and-signalr/)
+    - Azure Files storage mounts
+      - [Tutorial: Process images with FFmpeg on a mounted share](https://learn.microsoft.com/en-us/azure/azure-functions/tutorial-ffmpeg-processing-azure-files)
+      - [Tutorial: Durable text analysis on a mounted share](https://learn.microsoft.com/en-us/azure/durable-task/durable-functions/tutorial-durable-text-analysis-azure-files?toc=/azure/azure-functions/toc.json&bc=/azure/azure-functions/breadcrumb/toc.json)
+    - [Tutorial: Java with Azure Cosmos DB and Event Hubs](https://learn.microsoft.com/en-us/azure/azure-functions/functions-event-hub-cosmos-db)
+  - Integrate AI
+    - [Azure Functions skills for coding agents](https://learn.microsoft.com/en-us/azure/azure-functions/functions-skills)
+    - [Create AI-enabled functions](https://learn.microsoft.com/en-us/azure/azure-functions/functions-create-ai-enabled-apps)
+    - Agent bindings
+      - [Overview](https://learn.microsoft.com/en-us/azure/azure-functions/functions-agent-bindings)
+      - [Quickstart: Microsoft Agent Framework](https://learn.microsoft.com/en-us/azure/azure-functions/functions-agent-bindings-agent-framework)
+      - [Quickstart: GitHub Copilot SDK](https://learn.microsoft.com/en-us/azure/azure-functions/functions-agent-bindings-copilot-sdk)
+      - [Quickstart: Durable Functions](https://learn.microsoft.com/en-us/azure/azure-functions/functions-agent-bindings-agent-framework-durable)
+    - Custom remote MCP servers
+      - [Quickstart: MCP extension](https://learn.microsoft.com/en-us/azure/azure-functions/scenario-custom-remote-mcp-server)
+      - [Quickstart: MCP Apps](https://learn.microsoft.com/en-us/azure/azure-functions/scenario-mcp-apps)
+      - [Tutorial: Custom remote MCP](https://learn.microsoft.com/en-us/azure/azure-functions/functions-mcp-tutorial)
+      - [Self-hosted MCP servers](https://learn.microsoft.com/en-us/azure/azure-functions/self-hosted-mcp-servers)
+      - [MCP server authorization](https://learn.microsoft.com/en-us/azure/app-service/configure-authentication-mcp?toc=/azure/azure-functions/toc.json&bc=/azure/azure-functions/breadcrumb/toc.json)
+      - [Connect to Foundry Agent Service](https://learn.microsoft.com/en-us/azure/azure-functions/functions-mcp-foundry-tools)
+      - [Register an MCP server in API Center](https://learn.microsoft.com/en-us/azure/azure-functions/register-mcp-server-api-center)
+    - Hosted skills
+      - [What are hosted skills?](https://learn.microsoft.com/en-us/azure/azure-functions/functions-hosted-skills)
+      - [Scenarios](https://learn.microsoft.com/en-us/azure/azure-functions/functions-hosted-skills-scenarios)
+      - Quickstarts
+        - [Quickstart: Azure Developer CLI](https://learn.microsoft.com/en-us/azure/azure-functions/scenario-hosted-skills)
+        - [Quickstart: Canvas](https://learn.microsoft.com/en-us/azure/azure-functions/functions-hosted-skills-canvas)
+        - [Quickstart: AI coding assistant](https://learn.microsoft.com/en-us/azure/azure-functions/functions-hosted-skills-ai-coding-assistant)
+      - [Developer guide](https://learn.microsoft.com/en-us/azure/azure-functions/functions-hosted-skills-developer-guide)
+      - Features
+        - [Dynamic workflows overview](https://learn.microsoft.com/en-us/azure/azure-functions/functions-hosted-skills-dynamic-workflows)
+        - [Create and manage dynamic workflows](https://learn.microsoft.com/en-us/azure/azure-functions/functions-hosted-skills-dynamic-workflows-how-to)
+        - [Hosted Skill bindings](https://learn.microsoft.com/en-us/azure/azure-functions/functions-hosted-skills-bindings)
+        - [Migrate an existing workflow](https://learn.microsoft.com/en-us/azure/azure-functions/functions-hosted-skills-migrate)
+        - [Evaluate hosted skills](https://learn.microsoft.com/en-us/azure/azure-functions/functions-hosted-skills-evaluation)
+      - [Monitor and troubleshoot](https://learn.microsoft.com/en-us/azure/azure-functions/functions-hosted-skills-monitor-troubleshoot)
+      - [Reference](https://learn.microsoft.com/en-us/azure/azure-functions/functions-hosted-skills-reference)
+    - [Azure MCP server for Azure Functions](https://learn.microsoft.com/azure/developer/azure-mcp-server/services/azure-mcp-server-for-functions?toc=/azure/azure-functions/toc.json&bc=/azure/azure-functions/breadcrumb/toc.json)
+    - [GitHub Copilot for Azure](https://learn.microsoft.com/azure/developer/github-copilot-azure?toc=/azure/azure-functions/toc.json&bc=/azure/azure-functions/breadcrumb/toc.json)
+    - [Tutorial: Host MCP servers for AI-enabled functions](https://learn.microsoft.com/en-us/azure/azure-functions/functions-mcp-tutorial)
+    - Data + AI
+      - [Tutorial: Machine learning with TensorFlow](https://learn.microsoft.com/en-us/azure/azure-functions/functions-machine-learning-tensorflow)
+      - [Tutorial: Image classification with PyTorch](https://learn.microsoft.com/en-us/azure/azure-functions/machine-learning-pytorch)
+  - Deploy and configure
+    - Deployment
+      - [Deployment options](https://learn.microsoft.com/en-us/azure/azure-functions/functions-deployment-technologies)
+      - [Flex Consumption update strategies](https://learn.microsoft.com/en-us/azure/azure-functions/flex-consumption-site-updates)
     - Deploy
       - [Continuous deployment](https://learn.microsoft.com/en-us/azure/azure-functions/functions-continuous-deployment)
       - [Deployment slots](https://learn.microsoft.com/en-us/azure/azure-functions/functions-deployment-slots)
       - [Recover a Flex Consumption deployment](https://learn.microsoft.com/en-us/azure/azure-functions/functions-rollback-deployments)
       - Containers
-        - [Azure Container Apps hosting](https://learn.microsoft.com/en-us/azure/container-apps/functions-container-apps)
+        - [Quickstart: Azure Container Apps hosting](https://learn.microsoft.com/en-us/azure/container-apps/functions-container-apps)
         - [Work with containers](https://learn.microsoft.com/en-us/azure/azure-functions/functions-how-to-custom-container)
         - [Create functions in containers](https://learn.microsoft.com/en-us/azure/azure-functions/functions-create-container-registry)
         - [Functions in Kubernetes](https://learn.microsoft.com/en-us/azure/azure-functions/functions-kubernetes-keda)
-        - [Azure Container Apps hosting legacy](https://learn.microsoft.com/en-us/azure/azure-functions/functions-deploy-container-apps)
+        - [Quickstart: Azure Container Apps hosting legacy](https://learn.microsoft.com/en-us/azure/azure-functions/functions-deploy-container-apps)
       - [Build and deploy using Azure Pipelines](https://learn.microsoft.com/en-us/azure/azure-functions/functions-how-to-azure-devops)
       - [Build and deploy using GitHub Actions](https://learn.microsoft.com/en-us/azure/azure-functions/functions-how-to-github-actions)
       - [Package-based deployment](https://learn.microsoft.com/en-us/azure/azure-functions/deployment-zip-push)
       - [Package management](https://learn.microsoft.com/en-us/azure/azure-functions/functions-reference-node)
       - [Managing dependencies](https://learn.microsoft.com/en-us/azure/azure-functions/functions-reference-node)
-      - [Deploy using the Jenkins plugin](https://learn.microsoft.com/azure/developer/jenkins/deploy-to-azure-functions?toc=/azure/azure-functions/toc.json&bc=/azure/azure-functions/breadcrumb/toc.json)
+      - [Tutorial: Deploy using the Jenkins plugin](https://learn.microsoft.com/azure/developer/jenkins/deploy-to-azure-functions?toc=/azure/azure-functions/toc.json&bc=/azure/azure-functions/breadcrumb/toc.json)
     - Configure
       - [Manage a function app](https://learn.microsoft.com/en-us/azure/azure-functions/functions-how-to-use-azure-function-app-settings)
       - [Work with Flex Consumption apps](https://learn.microsoft.com/en-us/azure/azure-functions/flex-consumption-how-to)
@@ -222,13 +249,40 @@
       - [Set the runtime version](https://learn.microsoft.com/en-us/azure/azure-functions/set-runtime-version)
       - [Disable a function](https://learn.microsoft.com/en-us/azure/azure-functions/disable-function)
       - [Networking](https://learn.microsoft.com/en-us/azure/azure-functions/configure-networking-how-to)
+  - Hosting, scale, and performance
+    - Hosting and scale
+      - [Flex Consumption plan](https://learn.microsoft.com/en-us/azure/azure-functions/flex-consumption-plan)
+      - [OS-level dependencies via containers](https://learn.microsoft.com/en-us/azure/azure-functions/flex-consumption-os-level-dependencies)
+      - [Premium plan](https://learn.microsoft.com/en-us/azure/azure-functions/functions-premium-plan)
+      - [Dedicated plan](https://learn.microsoft.com/en-us/azure/azure-functions/dedicated-plan)
+      - Container hosting
+        - [Containerized functions](https://learn.microsoft.com/en-us/azure/azure-functions/container-concepts)
+        - [Azure Container Apps hosting](https://learn.microsoft.com/en-us/azure/azure-functions/functions-container-apps-hosting)
+      - [Consumption plan legacy](https://learn.microsoft.com/en-us/azure/azure-functions/consumption-plan)
+      - [Host MCP servers](https://learn.microsoft.com/en-us/azure/azure-functions/self-hosted-mcp-servers)
+    - [Consumption plan costs](https://learn.microsoft.com/en-us/azure/azure-functions/functions-consumption-costs)
+  - Monitor and troubleshoot
     - Monitor
-      - [Monitor Azure Functions](https://learn.microsoft.com/en-us/azure/azure-functions/monitor-functions)
+      - [Overview](https://learn.microsoft.com/en-us/azure/azure-functions/monitor-functions)
       - [Monitor function executions](https://learn.microsoft.com/en-us/azure/azure-functions/functions-monitoring)
       - [Configure monitoring](https://learn.microsoft.com/en-us/azure/azure-functions/configure-monitoring)
       - [Analyze telemetry data](https://learn.microsoft.com/en-us/azure/azure-functions/analyze-telemetry-data)
       - [Stream execution logs](https://learn.microsoft.com/en-us/azure/azure-functions/streaming-logs)
       - [Work with OpenTelemetry](https://learn.microsoft.com/en-us/azure/azure-functions/opentelemetry-howto)
+    - [Tutorial: OpenTelemetry distributed tracing](https://learn.microsoft.com/en-us/azure/azure-functions/monitor-functions-opentelemetry-distributed-tracing)
+    - [Diagnostics](https://learn.microsoft.com/en-us/azure/azure-functions/functions-diagnostics)
+    - Troubleshoot
+      - [Storage connections](https://learn.microsoft.com/en-us/azure/azure-functions/functions-recover-storage-account)
+      - [Azure Cosmos DB bindings](https://learn.microsoft.com/azure/cosmos-db/troubleshoot-changefeed-functions?toc=/azure/azure-functions/toc.json&bc=/azure/azure-functions/breadcrumb/toc.json)
+      - [Node.js](https://learn.microsoft.com/en-us/azure/azure-functions/functions-node-troubleshoot)
+      - Python
+        - [General troubleshooting](https://learn.microsoft.com/en-us/azure/azure-functions/recover-python-functions)
+        - [Scale and performance](https://learn.microsoft.com/en-us/azure/azure-functions/python-scale-performance-reference)
+        - [Memory profiling](https://learn.microsoft.com/en-us/azure/azure-functions/python-memory-profiler-reference)
+  - Authentication and security
+    - Security
+      - [Overview](https://learn.microsoft.com/en-us/azure/azure-functions/security-concepts)
+      - [Security baseline](https://learn.microsoft.com/security/benchmark/azure/baselines/functions-security-baseline?toc=/azure/azure-functions/toc.json&bc=/azure/azure-functions/breadcrumb/toc.json)
     - Authenticate
       - Configure auth providers
         - [Authenticate with Microsoft Entra ID](https://learn.microsoft.com/en-us/azure/app-service/configure-authentication-provider-aad?toc=/azure/azure-functions/toc.json&bc=/azure/azure-functions/breadcrumb/toc.json)
@@ -252,70 +306,20 @@
       - [Use an agent identity](https://learn.microsoft.com/en-us/azure/app-service/overview-agent-identity?toc=/azure/azure-functions/toc.json&bc=/azure/azure-functions/breadcrumb/toc.json)
       - [Reference secrets from Key Vault](https://learn.microsoft.com/en-us/azure/app-service/app-service-key-vault-references?toc=/azure/azure-functions/toc.json&bc=/azure/azure-functions/breadcrumb/toc.json)
       - [Encrypt site data](https://learn.microsoft.com/en-us/azure/azure-functions/configure-encrypt-at-rest-using-cmk)
-    - Integrate
-      - Connect to services
-        - [Azure Cosmos DB - portal](https://learn.microsoft.com/en-us/azure/azure-functions/functions-integrate-store-unstructured-data-cosmosdb)
-        - Storage
-          - [Azure portal](https://learn.microsoft.com/en-us/azure/azure-functions/functions-integrate-storage-queue-output-binding)
-          - [Visual Studio Code](https://learn.microsoft.com/en-us/azure/azure-functions/functions-add-output-binding-storage-queue-vs-code)
-          - [Visual Studio](https://learn.microsoft.com/en-us/azure/azure-functions/functions-add-output-binding-storage-queue-vs)
-          - [Python](https://learn.microsoft.com/en-us/azure/azure-functions/functions-add-output-binding-storage-queue-cli?pivots=programming-language-python)
-        - SignalR
-          - [C#](https://learn.microsoft.com/en-us/azure/azure-signalr/signalr-quickstart-azure-functions-csharp?toc=/azure/azure-functions/toc.json&bc=/azure/azure-functions/breadcrumb/toc.json)
-          - [Java](https://learn.microsoft.com/en-us/azure/azure-signalr/signalr-quickstart-azure-functions-java?toc=/azure/azure-functions/toc.json&bc=/azure/azure-functions/breadcrumb/toc.json)
-          - [JavaScript](https://learn.microsoft.com/en-us/azure/azure-signalr/signalr-quickstart-azure-functions-javascript?toc=/azure/azure-functions/toc.json&bc=/azure/azure-functions/breadcrumb/toc.json)
-          - [Python](https://learn.microsoft.com/en-us/azure/azure-signalr/signalr-quickstart-azure-functions-python?toc=/azure/azure-functions/toc.json&bc=/azure/azure-functions/breadcrumb/toc.json)
-        - [Web PubSub](https://learn.microsoft.com/en-us/azure/azure-web-pubsub/tutorial-serverless-notification?toc=/azure/azure-functions/toc.json&bc=/azure/azure-functions/breadcrumb/toc.json)
-        - [Work with Event Grid](https://learn.microsoft.com/en-us/azure/azure-functions/event-grid-how-tos)
-      - [Connect to a virtual Network](https://learn.microsoft.com/en-us/azure/azure-functions/functions-create-vnet)
-      - Create OpenAPI definitions
-        - [API Management integration portal](https://learn.microsoft.com/en-us/azure/azure-functions/functions-openapi-definition)
-        - [Visual Studio with API Management C#](https://learn.microsoft.com/en-us/azure/azure-functions/openapi-apim-integrate-visual-studio)
-      - [Use a managed identity](https://learn.microsoft.com/en-us/azure/app-service/overview-managed-identity?toc=/azure/azure-functions/toc.json&bc=/azure/azure-functions/breadcrumb/toc.json)
-      - [Manage on-premises resources](https://learn.microsoft.com/en-us/azure/azure-functions/functions-hybrid-powershell)
-    - Troubleshoot
-      - [Storage connections](https://learn.microsoft.com/en-us/azure/azure-functions/functions-recover-storage-account)
-      - [Azure Cosmos DB bindings](https://learn.microsoft.com/azure/cosmos-db/troubleshoot-changefeed-functions?toc=/azure/azure-functions/toc.json&bc=/azure/azure-functions/breadcrumb/toc.json)
-      - [Node.js](https://learn.microsoft.com/en-us/azure/azure-functions/functions-node-troubleshoot)
-      - Python
-        - [General troubleshooting](https://learn.microsoft.com/en-us/azure/azure-functions/recover-python-functions)
-        - [Scale and performance](https://learn.microsoft.com/en-us/azure/azure-functions/python-scale-performance-reference)
-        - [Memory profiling](https://learn.microsoft.com/en-us/azure/azure-functions/python-memory-profiler-reference)
-  - AI
-    - [Azure Functions skills for coding agents](https://learn.microsoft.com/en-us/azure/azure-functions/functions-skills)
-    - [Create AI-enabled functions](https://learn.microsoft.com/en-us/azure/azure-functions/functions-create-ai-enabled-apps)
-    - Agent bindings
-      - [Overview](https://learn.microsoft.com/en-us/azure/azure-functions/functions-agent-bindings)
-      - [Microsoft Agent Framework quickstart](https://learn.microsoft.com/en-us/azure/azure-functions/functions-agent-bindings-agent-framework)
-      - [GitHub Copilot SDK quickstart](https://learn.microsoft.com/en-us/azure/azure-functions/functions-agent-bindings-copilot-sdk)
-      - [Durable Functions quickstart](https://learn.microsoft.com/en-us/azure/azure-functions/functions-agent-bindings-agent-framework-durable)
-    - Custom remote MCP servers
-      - [MCP extension quickstart](https://learn.microsoft.com/en-us/azure/azure-functions/scenario-custom-remote-mcp-server)
-      - [MCP Apps quickstart](https://learn.microsoft.com/en-us/azure/azure-functions/scenario-mcp-apps)
-      - [Custom remote MCP tutorial](https://learn.microsoft.com/en-us/azure/azure-functions/functions-mcp-tutorial)
-      - [Self-hosted MCP servers](https://learn.microsoft.com/en-us/azure/azure-functions/self-hosted-mcp-servers)
-      - [MCP server authorization](https://learn.microsoft.com/en-us/azure/app-service/configure-authentication-mcp?toc=/azure/azure-functions/toc.json&bc=/azure/azure-functions/breadcrumb/toc.json)
-      - [Connect to Foundry Agent Service](https://learn.microsoft.com/en-us/azure/azure-functions/functions-mcp-foundry-tools)
-      - [Register an MCP server in API Center](https://learn.microsoft.com/en-us/azure/azure-functions/register-mcp-server-api-center)
-    - Hosted skills
-      - [What are hosted skills?](https://learn.microsoft.com/en-us/azure/azure-functions/functions-hosted-skills)
-      - [Scenarios](https://learn.microsoft.com/en-us/azure/azure-functions/functions-hosted-skills-scenarios)
-      - Quickstarts
-        - [Azure Developer CLI](https://learn.microsoft.com/en-us/azure/azure-functions/scenario-hosted-skills)
-        - [Canvas](https://learn.microsoft.com/en-us/azure/azure-functions/functions-hosted-skills-canvas)
-        - [AI coding assistant](https://learn.microsoft.com/en-us/azure/azure-functions/functions-hosted-skills-ai-coding-assistant)
-      - [Developer guide](https://learn.microsoft.com/en-us/azure/azure-functions/functions-hosted-skills-developer-guide)
-      - Features
-        - [Dynamic workflows overview](https://learn.microsoft.com/en-us/azure/azure-functions/functions-hosted-skills-dynamic-workflows)
-        - [Create and manage dynamic workflows](https://learn.microsoft.com/en-us/azure/azure-functions/functions-hosted-skills-dynamic-workflows-how-to)
-        - [Hosted Skill bindings](https://learn.microsoft.com/en-us/azure/azure-functions/functions-hosted-skills-bindings)
-        - [Migrate an existing workflow](https://learn.microsoft.com/en-us/azure/azure-functions/functions-hosted-skills-migrate)
-        - [Evaluate hosted skills](https://learn.microsoft.com/en-us/azure/azure-functions/functions-hosted-skills-evaluation)
-      - [Monitor and troubleshoot](https://learn.microsoft.com/en-us/azure/azure-functions/functions-hosted-skills-monitor-troubleshoot)
-      - [Reference](https://learn.microsoft.com/en-us/azure/azure-functions/functions-hosted-skills-reference)
-    - [Azure MCP server for Azure Functions](https://learn.microsoft.com/azure/developer/azure-mcp-server/services/azure-mcp-server-for-functions?toc=/azure/azure-functions/toc.json&bc=/azure/azure-functions/breadcrumb/toc.json)
-    - [GitHub Copilot for Azure](https://learn.microsoft.com/azure/developer/github-copilot-azure?toc=/azure/azure-functions/toc.json&bc=/azure/azure-functions/breadcrumb/toc.json)
-  - Migration guides
+    - [Tutorial: Access Azure SQL with managed identity](https://learn.microsoft.com/en-us/azure/azure-functions/functions-identity-access-azure-sql-with-managed-identity)
+  - Networking and service connections
+    - [Networking options](https://learn.microsoft.com/en-us/azure/azure-functions/functions-networking-options)
+    - [IP addresses](https://learn.microsoft.com/en-us/azure/azure-functions/ip-addresses)
+    - Networking
+      - [Tutorial: Connect to a Virtual Network](https://learn.microsoft.com/en-us/azure/azure-functions/functions-create-vnet)
+      - [Tutorial: Establish private site access](https://learn.microsoft.com/en-us/azure/azure-functions/functions-create-private-site-access)
+      - [Tutorial: Use an outbound NAT gateway](https://learn.microsoft.com/en-us/azure/azure-functions/functions-how-to-use-nat-gateway)
+  - Reliability
+    - Reliability
+      - [Availability zones and disaster recovery](https://learn.microsoft.com/azure/reliability/reliability-functions?toc=/azure/azure-functions/toc.json&bc=/azure/azure-functions/breadcrumb/toc.json)
+      - [Zone redundancy](https://learn.microsoft.com/en-us/azure/azure-functions/functions-zone-redundancy)
+      - [Migrate to a zone-redundant plan](https://learn.microsoft.com/azure/reliability/migrate-functions?toc=%2fazure%2fazure-functions%2ftoc.json)
+  - Migrate and upgrade
     - [Migrate from AWS Lambda](https://learn.microsoft.com/en-us/azure/azure-functions/migration/migrate-aws-lambda-to-azure-functions)
     - [Migrate Consumption plan apps to Flex Consumption](https://learn.microsoft.com/en-us/azure/azure-functions/migration/migrate-plan-consumption-to-flex)
     - Upgrade runtime versions
