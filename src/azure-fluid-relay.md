@@ -1,8 +1,9 @@
 # Azure Fluid Relay documentation
-> Azure Fluid Relay is a managed cloud service that supports Fluid Framework Clients
+> Azure Fluid Relay will retire on June 2, 2027. Transition to a self-hosted Fluid service before that date.
   - [Azure Fluid Relay documentation](https://learn.microsoft.com/en-us/azure/azure-fluid-relay/)
   - Overview
     - [Azure Fluid Relay overview](https://learn.microsoft.com/en-us/azure/azure-fluid-relay/overview/overview)
+    - [Retirement notice](https://azure.microsoft.com/updates?id=570498)
   - Quickstarts
     - [Quickstart: Dice Roller](https://learn.microsoft.com/en-us/azure/azure-fluid-relay/quickstarts/quickstart-dice-roll)
   - Concepts

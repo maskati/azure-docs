@@ -31,9 +31,8 @@
       - [Front Door manager](https://learn.microsoft.com/en-us/azure/frontdoor/manager)
       - [Create a new endpoint](https://learn.microsoft.com/en-us/azure/frontdoor/how-to-configure-endpoints)
       - Domains
-        - [Domains in Azure Front Door](https://learn.microsoft.com/en-us/azure/frontdoor/domain)
+        - [Custom domains and HTTPS](https://learn.microsoft.com/en-us/azure/frontdoor/domain)
         - [Add a custom domain](https://learn.microsoft.com/en-us/azure/frontdoor/standard-premium/how-to-add-custom-domain)
-        - [Configure HTTPS on a custom domain](https://learn.microsoft.com/en-us/azure/frontdoor/standard-premium/how-to-configure-https-custom-domain)
         - [Apex domains](https://learn.microsoft.com/en-us/azure/frontdoor/apex-domain)
         - [Add a root or apex domain](https://learn.microsoft.com/en-us/azure/frontdoor/apex-domain-onboard)
         - [Wildcard domains](https://learn.microsoft.com/en-us/azure/frontdoor/front-door-wildcard-domain?pivots=front-door-standard-premium)

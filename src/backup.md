@@ -59,6 +59,7 @@
       - [Plan backup protection against ransomware](https://learn.microsoft.com/en-us/azure/security/fundamentals/backup-plan-to-protect-against-ransomware?toc=/azure/backup/toc.json&bc=/azure/backup/breadcrumb/toc.json)
       - [Azure role-based access control](https://learn.microsoft.com/en-us/azure/backup/backup-rbac-rs-vault)
       - [Enforce security controls with Azure Policy](https://learn.microsoft.com/en-us/azure/backup/security-controls-policy)
+      - [Plan backup and cyber recovery for regulatory requirements with Azure Backup](https://learn.microsoft.com/en-us/azure/backup/regulatory-compliance-feature-map)
     - Protect backups
       - [Secure your Azure Backup deployment](https://learn.microsoft.com/en-us/azure/backup/secure-backup)
       - Multi-user authorization
