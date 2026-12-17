@@ -5,6 +5,7 @@
     - [Functions overview](https://learn.microsoft.com/en-us/azure/azure-functions/functions-overview)
     - [Scenarios](https://learn.microsoft.com/en-us/azure/azure-functions/functions-scenarios)
     - [AI-enabled functions](https://learn.microsoft.com/en-us/azure/azure-functions/functions-create-ai-enabled-apps)
+    - [Hosted skills](https://learn.microsoft.com/en-us/azure/azure-functions/functions-hosted-skills)
     - [Get started](https://learn.microsoft.com/en-us/azure/azure-functions/functions-get-started)
     - [Durable Functions](https://learn.microsoft.com/en-us/azure/durable-task/durable-functions/durable-functions-overview)
     - [Serverless comparison](https://learn.microsoft.com/en-us/azure/azure-functions/functions-compare-logic-apps-ms-flow-webjobs)
@@ -75,6 +76,7 @@
       - [Build Options](https://learn.microsoft.com/en-us/azure/azure-functions/python-build-options)
       - [Scale and performance recommendations](https://learn.microsoft.com/en-us/azure/azure-functions/python-scale-performance-reference)
       - [Samples](https://learn.microsoft.com/samples/browse/?products=azure-functions&languages=python)
+      - [Hosted Skill bindings](https://learn.microsoft.com/en-us/azure/azure-functions/functions-hosted-skills-bindings)
       - [Python worker extensions](https://learn.microsoft.com/en-us/azure/azure-functions/develop-python-worker-extensions)
       - Troubleshooting
         - [General troubleshooting](https://learn.microsoft.com/en-us/azure/azure-functions/recover-python-functions)
@@ -438,6 +440,7 @@
         - [Overview](https://learn.microsoft.com/en-us/azure/azure-functions/functions-bindings-event-hubs)
         - [Trigger](https://learn.microsoft.com/en-us/azure/azure-functions/functions-bindings-event-hubs-trigger)
         - [Output](https://learn.microsoft.com/en-us/azure/azure-functions/functions-bindings-event-hubs-output)
+      - [Hosted Skill Python](https://learn.microsoft.com/en-us/azure/azure-functions/functions-hosted-skills-bindings)
       - HTTP and webhooks
         - [Overview](https://learn.microsoft.com/en-us/azure/azure-functions/functions-bindings-http-webhook)
         - [Trigger](https://learn.microsoft.com/en-us/azure/azure-functions/functions-bindings-http-webhook-trigger)

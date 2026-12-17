@@ -147,9 +147,8 @@
     - [Generate and deploy a platform landing zone](https://learn.microsoft.com/en-us/azure/migrate/platform-landing-zone)
     - [Redeploy servers to Azure VMs with scoped data copy](https://learn.microsoft.com/en-us/azure/migrate/server-redeploy)
     - Support Matrix
-      - [Overview of server migration methods](https://learn.microsoft.com/en-us/azure/migrate/server-migrate-overview)
       - [VMware vSphere migration requirements](https://learn.microsoft.com/en-us/azure/migrate/migrate-support-matrix-vmware-migration)
-      - [Physical Agent-based migration requirements](https://learn.microsoft.com/en-us/azure/site-recovery/vmware-physical-azure-support-matrix?toc=/azure/migrate/toc.json)
+      - [Physical servers agent-based migration requirements](https://learn.microsoft.com/en-us/azure/migrate/migrate-support-matrix-physical-migration)
       - [Hyper-V migration requirements](https://learn.microsoft.com/en-us/azure/migrate/migrate-support-matrix-hyper-v-migration)
   - Modernize applications
     - [Overview of Web App Migration and Modernization](https://learn.microsoft.com/en-us/azure/migrate/web-app-migration-modernization)
