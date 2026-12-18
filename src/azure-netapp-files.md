@@ -138,6 +138,8 @@
         - [Understand Azure NetApp Files cache volumes](https://learn.microsoft.com/en-us/azure/azure-netapp-files/cache-volumes)
         - [Requirements and considerations for Azure NetApp Files cache volumes](https://learn.microsoft.com/en-us/azure/azure-netapp-files/cache-requirements)
         - [Understand resizing guidelines for Azure NetApp Files cache volumes](https://learn.microsoft.com/en-us/azure/azure-netapp-files/cache-volumes-resize-guidelines)
+        - [Understand Azure NetApp Files cache origin volumes](https://learn.microsoft.com/en-us/azure/azure-netapp-files/cache-origin-volumes)
+        - [Requirements and considerations for Azure NetApp Files cache origin volumes](https://learn.microsoft.com/en-us/azure/azure-netapp-files/cache-origin-requirements)
       - Understand ransomware protection
         - [Understand Azure NetApp Files advanced ransomware protection](https://learn.microsoft.com/en-us/azure/azure-netapp-files/advanced-ransomware-protection)
         - [Requirements and considerations for Azure NetApp Files advanced ransomware protection](https://learn.microsoft.com/en-us/azure/azure-netapp-files/ransomware-protection-requirements)
@@ -203,6 +205,7 @@
           - [Configure Unix permissions and change ownership mode](https://learn.microsoft.com/en-us/azure/azure-netapp-files/configure-unix-permissions-change-ownership-mode)
           - [Configure access control lists for NFSv4.1](https://learn.microsoft.com/en-us/azure/azure-netapp-files/configure-access-control-lists)
           - [Manage SMB share ACLs in Azure NetApp Files](https://learn.microsoft.com/en-us/azure/azure-netapp-files/manage-smb-share-access-control-lists)
+          - [Manage SMB open files in Azure NetApp Files](https://learn.microsoft.com/en-us/azure/azure-netapp-files/manage-smb-open-files)
           - [Configure network features for a volume](https://learn.microsoft.com/en-us/azure/azure-netapp-files/configure-network-features)
           - [Configure customer-managed keys](https://learn.microsoft.com/en-us/azure/azure-netapp-files/configure-customer-managed-keys)
           - [Configure customer-managed keys with managed HSM](https://learn.microsoft.com/en-us/azure/azure-netapp-files/configure-customer-managed-keys-hardware)
@@ -272,6 +275,8 @@
         - [Change the service level of an Azure NetApp Files cache volume](https://learn.microsoft.com/en-us/azure/azure-netapp-files/change-cache-volume-service-level)
         - [Break file locks for an Azure NetApp Files cache volume](https://learn.microsoft.com/en-us/azure/azure-netapp-files/break-file-locks-cache-volume)
         - [Reset SMB password for an Azure NetApp Files cache volume](https://learn.microsoft.com/en-us/azure/azure-netapp-files/reset-password-cache-volumes)
+        - [Configure a cache origin volume for Azure NetApp Files](https://learn.microsoft.com/en-us/azure/azure-netapp-files/configure-cache-origin-volume)
+        - [Monitor Azure NetApp Files cache origin volumes](https://learn.microsoft.com/en-us/azure/azure-netapp-files/monitor-cache-origin-volumes)
       - Manage ransomware protection
         - [Manage advanced ransomware protection](https://learn.microsoft.com/en-us/azure/azure-netapp-files/ransomware-configure)
       - Manage volume relocation
@@ -285,6 +290,8 @@
       - [Troubleshoot using diagnose and solve problems tool](https://learn.microsoft.com/en-us/azure/azure-netapp-files/troubleshoot-diagnose-solve-problems)
       - [Troubleshoot capacity pool errors](https://learn.microsoft.com/en-us/azure/azure-netapp-files/troubleshoot-capacity-pools)
       - [Troubleshoot volume errors](https://learn.microsoft.com/en-us/azure/azure-netapp-files/troubleshoot-volumes)
+      - [Troubleshoot cache origin volume errors](https://learn.microsoft.com/en-us/azure/azure-netapp-files/troubleshoot-cache-origin-volumes)
+      - [Troubleshoot peering errors](https://learn.microsoft.com/en-us/azure/azure-netapp-files/troubleshoot-peering)
       - [Troubleshoot cache volume errors](https://learn.microsoft.com/en-us/azure/azure-netapp-files/troubleshoot-cache-volumes)
       - [Troubleshoot application volume group errors](https://learn.microsoft.com/en-us/azure/azure-netapp-files/troubleshoot-application-volume-groups)
       - [Troubleshoot snapshot policy errors](https://learn.microsoft.com/en-us/azure/azure-netapp-files/troubleshoot-snapshot-policies)
@@ -298,6 +305,7 @@
       - [Troubleshoot Microsoft Entra Kerberos authentication](https://learn.microsoft.com/en-us/azure/azure-netapp-files/troubleshoot-entra-kerberos-authentication)
       - [Troubleshoot SMB authentication and CIFS password reset failures](https://learn.microsoft.com/en-us/azure/azure-netapp-files/troubleshoot-authentication-password-reset-failure)
       - [Troubleshoot latency issues](https://learn.microsoft.com/en-us/azure/azure-netapp-files/troubleshoot-latency-issues)
+      - [Troubleshoot volume relocation](https://learn.microsoft.com/en-us/azure/azure-netapp-files/troubleshoot-volume-relocation)
   - FAQs
     - [Networking FAQs](https://learn.microsoft.com/en-us/azure/azure-netapp-files/faq-networking)
     - [Capacity management FAQs](https://learn.microsoft.com/en-us/azure/azure-netapp-files/faq-capacity-management)

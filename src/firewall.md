@@ -18,7 +18,6 @@
     - [AI Security concepts preview](https://learn.microsoft.com/en-us/azure/firewall/ai-security-concepts)
     - [Prompt Threat Protection concepts preview](https://learn.microsoft.com/en-us/azure/firewall/prompt-threat-protection)
     - [FQDN filtering](https://learn.microsoft.com/en-us/azure/firewall/domain-filtering-overview)
-    - [Geolocation filtering](https://learn.microsoft.com/en-us/azure/firewall/geo-ip-filtering)
     - [IDPS signature rule categories](https://learn.microsoft.com/en-us/azure/firewall/idps-signature-categories)
     - [Web categories](https://learn.microsoft.com/en-us/azure/firewall/web-categories)
     - [Rule processing logic](https://learn.microsoft.com/en-us/azure/firewall/rule-processing)
