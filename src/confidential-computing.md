@@ -69,6 +69,7 @@
         - [Confidential enclave nodes FAQ specialized](https://learn.microsoft.com/en-us/azure/confidential-computing/confidential-nodes-aks-faq.yml)
     - Confidential services
       - [Azure AI Search on confidential compute](https://learn.microsoft.com/azure/search/search-security-best-practices)
+      - [Azure Application Gateway Confidential Compute preview](https://learn.microsoft.com/azure/application-gateway/confidential-compute-overview)
       - [Azure Attestation](https://learn.microsoft.com/azure/attestation/quickstart-portal)
       - [Azure Confidential Clean Rooms preview](https://learn.microsoft.com/en-us/azure/confidential-computing/confidential-clean-rooms)
       - [Azure confidential ledger](https://learn.microsoft.com/azure/confidential-ledger/quickstart-portal)
@@ -81,7 +82,6 @@
       - [Azure Red Hat OpenShift confidential containers](https://docs.redhat.com/en/documentation/openshift_sandboxed_containers/1.12/html/deploying_confidential_containers_on_microsoft_azure_red_hat_openshift/index)
       - [Azure Service Bus Premium with confidential computing](https://learn.microsoft.com/azure/service-bus-messaging/confidential-computing)
       - [Azure Virtual Desktop on confidential VMs](https://learn.microsoft.com/azure/virtual-desktop/deploy-azure-virtual-desktop)
-      - [Confidential inferencing with Azure OpenAI Whisper preview](https://techcommunity.microsoft.com/blog/azureconfidentialcomputingblog/azure-ai-confidential-inferencing-technical-deep-dive/4253150)
       - [Confidential VMs for SQL Server](https://learn.microsoft.com/azure/azure-sql/virtual-machines/windows/sql-vm-create-confidential-vm-how-to)
       - [SQL Always Encrypted with secure enclaves](https://learn.microsoft.com/sql/relational-databases/security/encryption/configure-always-encrypted-enclaves)
     - Application enclaves on VMs Intel SGX, specialized

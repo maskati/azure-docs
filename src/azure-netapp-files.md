@@ -135,11 +135,13 @@
         - [Understand Azure NetApp Files replication](https://learn.microsoft.com/en-us/azure/azure-netapp-files/replication)
         - [Requirements and considerations for Azure NetApp Files replication](https://learn.microsoft.com/en-us/azure/azure-netapp-files/replication-requirements)
       - Understand caching
-        - [Understand Azure NetApp Files cache volumes](https://learn.microsoft.com/en-us/azure/azure-netapp-files/cache-volumes)
-        - [Requirements and considerations for Azure NetApp Files cache volumes](https://learn.microsoft.com/en-us/azure/azure-netapp-files/cache-requirements)
-        - [Understand resizing guidelines for Azure NetApp Files cache volumes](https://learn.microsoft.com/en-us/azure/azure-netapp-files/cache-volumes-resize-guidelines)
-        - [Understand Azure NetApp Files cache origin volumes](https://learn.microsoft.com/en-us/azure/azure-netapp-files/cache-origin-volumes)
-        - [Requirements and considerations for Azure NetApp Files cache origin volumes](https://learn.microsoft.com/en-us/azure/azure-netapp-files/cache-origin-requirements)
+        - Understand cache volumes
+          - [Understand Azure NetApp Files cache volumes](https://learn.microsoft.com/en-us/azure/azure-netapp-files/cache-volumes)
+          - [Requirements and considerations for Azure NetApp Files cache volumes](https://learn.microsoft.com/en-us/azure/azure-netapp-files/cache-requirements)
+          - [Understand resizing guidelines for Azure NetApp Files cache volumes](https://learn.microsoft.com/en-us/azure/azure-netapp-files/cache-volumes-resize-guidelines)
+        - Understand cache origin volumes
+          - [Understand Azure NetApp Files cache origin volumes](https://learn.microsoft.com/en-us/azure/azure-netapp-files/cache-origin-volumes)
+          - [Requirements and considerations for Azure NetApp Files cache origin volumes](https://learn.microsoft.com/en-us/azure/azure-netapp-files/cache-origin-requirements)
       - Understand ransomware protection
         - [Understand Azure NetApp Files advanced ransomware protection](https://learn.microsoft.com/en-us/azure/azure-netapp-files/advanced-ransomware-protection)
         - [Requirements and considerations for Azure NetApp Files advanced ransomware protection](https://learn.microsoft.com/en-us/azure/azure-netapp-files/ransomware-protection-requirements)
@@ -271,12 +273,14 @@
         - [Re-establish volume replication relationships](https://learn.microsoft.com/en-us/azure/azure-netapp-files/reestablish-deleted-volume-relationships)
         - [Test disaster recovery with cross-region replication](https://learn.microsoft.com/en-us/azure/azure-netapp-files/test-disaster-recovery)
       - Manage caching
-        - [Manage cache volumes](https://learn.microsoft.com/en-us/azure/azure-netapp-files/configure-cache-volumes)
-        - [Change the service level of an Azure NetApp Files cache volume](https://learn.microsoft.com/en-us/azure/azure-netapp-files/change-cache-volume-service-level)
-        - [Break file locks for an Azure NetApp Files cache volume](https://learn.microsoft.com/en-us/azure/azure-netapp-files/break-file-locks-cache-volume)
-        - [Reset SMB password for an Azure NetApp Files cache volume](https://learn.microsoft.com/en-us/azure/azure-netapp-files/reset-password-cache-volumes)
-        - [Configure a cache origin volume for Azure NetApp Files](https://learn.microsoft.com/en-us/azure/azure-netapp-files/configure-cache-origin-volume)
-        - [Monitor Azure NetApp Files cache origin volumes](https://learn.microsoft.com/en-us/azure/azure-netapp-files/monitor-cache-origin-volumes)
+        - Manage cache volumes
+          - [Manage cache volumes](https://learn.microsoft.com/en-us/azure/azure-netapp-files/configure-cache-volumes)
+          - [Change the service level of an Azure NetApp Files cache volume](https://learn.microsoft.com/en-us/azure/azure-netapp-files/change-cache-volume-service-level)
+          - [Break file locks for an Azure NetApp Files cache volume](https://learn.microsoft.com/en-us/azure/azure-netapp-files/break-file-locks-cache-volume)
+          - [Reset SMB password for an Azure NetApp Files cache volume](https://learn.microsoft.com/en-us/azure/azure-netapp-files/reset-password-cache-volumes)
+        - Manage cache origin volumes
+          - [Configure a cache origin volume for Azure NetApp Files](https://learn.microsoft.com/en-us/azure/azure-netapp-files/configure-cache-origin-volume)
+          - [Monitor Azure NetApp Files cache origin volumes](https://learn.microsoft.com/en-us/azure/azure-netapp-files/monitor-cache-origin-volumes)
       - Manage ransomware protection
         - [Manage advanced ransomware protection](https://learn.microsoft.com/en-us/azure/azure-netapp-files/ransomware-configure)
       - Manage volume relocation

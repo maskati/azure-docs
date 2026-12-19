@@ -88,6 +88,20 @@
           - [Single agent loop versus multiple agent loops](https://learn.microsoft.com/en-us/azure/logic-apps/single-versus-multiple-agents)
           - [Call AI agent loop sequentially](https://learn.microsoft.com/en-us/azure/logic-apps/set-up-prompt-chain-agent-workflow)
           - [Hand off AI agent loop tasks with chat continuity](https://learn.microsoft.com/en-us/azure/logic-apps/set-up-handoff-agent-workflow)
+      - Scalability patterns
+        - Service Bus message processing
+          - [Overview](https://learn.microsoft.com/en-us/azure/logic-apps/scalability-patterns/messaging-patterns/overview)
+          - Concepts
+            - [How Service Bus triggers work](https://learn.microsoft.com/en-us/azure/logic-apps/scalability-patterns/messaging-patterns/service-bus-triggers)
+            - [Service Bus trigger settings](https://learn.microsoft.com/en-us/azure/logic-apps/scalability-patterns/messaging-patterns/service-bus-listener-settings)
+            - [Scale Service Bus workflows](https://learn.microsoft.com/en-us/azure/logic-apps/scalability-patterns/messaging-patterns/scaling-standard)
+          - Design patterns
+            - [Process messages in parallel](https://learn.microsoft.com/en-us/azure/logic-apps/scalability-patterns/messaging-patterns/pattern-01-process-messages-parallel)
+            - [Pace message releases](https://learn.microsoft.com/en-us/azure/logic-apps/scalability-patterns/messaging-patterns/pattern-02-batch-trigger)
+            - [Limit concurrent runs](https://learn.microsoft.com/en-us/azure/logic-apps/scalability-patterns/messaging-patterns/pattern-03-limit-concurrent-runs)
+            - [Handle large messages](https://learn.microsoft.com/en-us/azure/logic-apps/scalability-patterns/messaging-patterns/pattern-04-large-messages)
+            - [Process messages in strict order](https://learn.microsoft.com/en-us/azure/logic-apps/scalability-patterns/messaging-patterns/pattern-05-strict-order)
+            - [Process long-running work and handle redelivery](https://learn.microsoft.com/en-us/azure/logic-apps/scalability-patterns/messaging-patterns/pattern-06-peek-lock-long-running)
       - Develop for rules engine integration
         - [Overview for rules engine integration](https://learn.microsoft.com/en-us/azure/logic-apps/rules-engine/rules-engine-overview)
         - [Create business rules](https://learn.microsoft.com/en-us/azure/logic-apps/rules-engine/create-rules)
