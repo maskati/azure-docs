@@ -83,7 +83,7 @@
       - [MQTT event handler protocol](https://learn.microsoft.com/en-us/azure/azure-web-pubsub/reference-mqtt-cloud-events)
       - [REST API for MQTT](https://learn.microsoft.com/en-us/azure/azure-web-pubsub/reference-rest-api-mqtt)
       - [Cross-protocol communication](https://learn.microsoft.com/en-us/azure/azure-web-pubsub/reference-mqtt-cross-protocol-communication)
-  - Chat Preview
+  - Chat
     - [Overview](https://learn.microsoft.com/en-us/azure/azure-web-pubsub/chat-overview)
     - Quickstart and tutorial
       - [Configure storage and enable Chat](https://learn.microsoft.com/en-us/azure/azure-web-pubsub/chat-howto-enable-chat)
