@@ -15,7 +15,13 @@
       - [EV routing using Jupyter Notebooks](https://learn.microsoft.com/en-us/azure/azure-maps/tutorial-ev-routing)
       - [Analyze weather data using Jupyter Notebooks](https://learn.microsoft.com/en-us/azure/azure-maps/weather-service-tutorial)
       - [Analyze trip data using Snap to Roads](https://learn.microsoft.com/en-us/azure/azure-maps/tutorial-snap-to-Road)
+    - Connect your data to Azure Maps
+      - [Intro - Connect your data to Azure Maps](https://learn.microsoft.com/en-us/azure/azure-maps/tutorial-connect-data-azure-maps-intro)
+      - [1 - Set up a spatial database](https://learn.microsoft.com/en-us/azure/azure-maps/tutorial-connect-data-azure-maps-setup-spatial-database)
+      - [2 - Create a spatial REST API](https://learn.microsoft.com/en-us/azure/azure-maps/tutorial-connect-data-azure-maps-create-spatial-rest-api)
+      - [3 - Integrate with Azure Maps](https://learn.microsoft.com/en-us/azure/azure-maps/tutorial-connect-data-azure-maps-integration)
   - Concepts
+    - [Understand Azure Maps Transactions](https://learn.microsoft.com/en-us/azure/azure-maps/understanding-azure-maps-transactions)
     - Security & Identity
       - [Authentication with Azure Maps](https://learn.microsoft.com/en-us/azure/azure-maps/azure-maps-authentication)
       - [Authentication best practices](https://learn.microsoft.com/en-us/azure/azure-maps/authentication-best-practices)
@@ -38,42 +44,8 @@
     - Weather service
       - [Weather service concepts](https://learn.microsoft.com/en-us/azure/azure-maps/weather-services-concepts)
       - [Weather service FAQ](https://learn.microsoft.com/en-us/azure/azure-maps/weather-services-faq.yml)
+    - [Azure Maps QPS Rate Limits](https://learn.microsoft.com/en-us/azure/azure-maps/azure-maps-qps-rate-limits)
   - How-to guides
-    - Migrate from Bing Maps
-      - [Bing Maps migration overview](https://learn.microsoft.com/en-us/azure/azure-maps/migrate-bing-maps-overview)
-      - Migrate Web SDK
-        - [Migrate Web SDK](https://learn.microsoft.com/en-us/azure/azure-maps/migrate-from-bing-maps-web-app)
-        - [Use Copilot to help migrate](https://learn.microsoft.com/en-us/azure/azure-maps/migrate-help-using-copilot)
-      - Migrate REST API
-        - Bing Maps Imagery Services
-          - [Get Imagery Metadata](https://learn.microsoft.com/en-us/azure/azure-maps/migrate-get-imagery-metadata)
-          - [Get a Static Map](https://learn.microsoft.com/en-us/azure/azure-maps/migrate-get-static-map)
-        - Bing Maps Locations Services
-          - [Find a Location by Address](https://learn.microsoft.com/en-us/azure/azure-maps/migrate-find-location-address)
-          - [Find a Location by Point](https://learn.microsoft.com/en-us/azure/azure-maps/migrate-find-location-by-point)
-          - [Find a Location by Query](https://learn.microsoft.com/en-us/azure/azure-maps/migrate-find-location-query)
-        - Bing Maps Routes Services
-          - [Calculate a Route](https://learn.microsoft.com/en-us/azure/azure-maps/migrate-calculate-route)
-          - [Calculate a Truck Route](https://learn.microsoft.com/en-us/azure/azure-maps/migrate-calculate-truck-route)
-        - Bing Maps Spatial Data Services SDS
-          - [Data Source Management](https://learn.microsoft.com/en-us/azure/azure-maps/migrate-sds-data-source-management)
-          - [Geocode Dataflow](https://learn.microsoft.com/en-us/azure/azure-maps/migrate-geocode-dataflow)
-          - [Geodata](https://learn.microsoft.com/en-us/azure/azure-maps/migrate-geodata)
-        - Bing Maps Time Zone Services
-          - [Find Time Zone](https://learn.microsoft.com/en-us/azure/azure-maps/migrate-find-time-zone)
-        - Bing Maps Traffic Services
-          - [Get Traffic Incidents](https://learn.microsoft.com/en-us/azure/azure-maps/migrate-get-traffic-incidents)
-    - Migrate from Google Maps
-      - [Migrate from Google Maps](https://learn.microsoft.com/en-us/azure/azure-maps/migrate-from-google-maps)
-      - [Migrate a web app](https://learn.microsoft.com/en-us/azure/azure-maps/migrate-from-google-maps-web-app)
-      - [Migrate a web service](https://learn.microsoft.com/en-us/azure/azure-maps/migrate-from-google-maps-web-services)
-    - Migrate from previous versions
-      - [Android SDK migration guide](https://learn.microsoft.com/en-us/azure/azure-maps/android-sdk-migration-guide)
-      - [iOS SDK migration guide](https://learn.microsoft.com/en-us/azure/azure-maps/ios-sdk-migration-guide)
-      - [Migrate Azure Maps Render 1.0 APIs](https://learn.microsoft.com/en-us/azure/azure-maps/migrate-render-v1-api)
-      - [Migrate Azure Maps Search 1.0 APIs](https://learn.microsoft.com/en-us/azure/azure-maps/migrate-search-v1-api)
-      - [Migrate Azure Maps Route 1.0 APIs](https://learn.microsoft.com/en-us/azure/azure-maps/migrate-route-v1-api)
-      - [Migrate Azure Maps Traffic 1.0 APIs](https://learn.microsoft.com/en-us/azure/azure-maps/migrate-traffic-v1-api)
     - Manage Maps accounts
       - [Create account with ARM template](https://learn.microsoft.com/en-us/azure/azure-maps/how-to-create-template)
       - [Manage accounts](https://learn.microsoft.com/en-us/azure/azure-maps/how-to-manage-account-keys)
@@ -84,23 +56,10 @@
         - [How to secure account with a SAS token](https://learn.microsoft.com/en-us/azure/azure-maps/how-to-secure-sas-app)
         - [How to secure non-interactive sign-in single page application](https://learn.microsoft.com/en-us/azure/azure-maps/how-to-secure-spa-app)
         - [How to secure input constrained application](https://learn.microsoft.com/en-us/azure/azure-maps/how-to-secure-device-code)
+      - [Manage consent](https://learn.microsoft.com/en-us/azure/azure-maps/how-to-manage-consent)
       - [Azure Maps account pricing](https://learn.microsoft.com/en-us/azure/azure-maps/how-to-manage-pricing-tier)
       - [View usage metrics](https://learn.microsoft.com/en-us/azure/azure-maps/how-to-view-api-usage)
-    - Get map data from REST APIs
-      - [Search for an address](https://learn.microsoft.com/en-us/azure/azure-maps/how-to-search-for-address)
-      - [Best Practices using Search Service](https://learn.microsoft.com/en-us/azure/azure-maps/how-to-use-best-practices-for-search)
-      - [Best Practices using Route Service](https://learn.microsoft.com/en-us/azure/azure-maps/how-to-use-best-practices-for-routing)
-      - [Create multi-itinerary optimization service](https://learn.microsoft.com/en-us/azure/azure-maps/itinerary-optimization-service)
-      - [Render custom data on static map](https://learn.microsoft.com/en-us/azure/azure-maps/how-to-render-custom-data)
-      - [Request real-time and forecasted weather data](https://learn.microsoft.com/en-us/azure/azure-maps/how-to-request-weather-data)
-    - Develop with the REST SDK
-      - [REST SDK Developer Guide](https://learn.microsoft.com/en-us/azure/azure-maps/rest-sdk-developer-guide)
-      - [C# REST SDK Developers Guide](https://learn.microsoft.com/en-us/azure/azure-maps/how-to-dev-guide-csharp-sdk)
-      - [Python REST SDK Developers Guide](https://learn.microsoft.com/en-us/azure/azure-maps/how-to-dev-guide-py-sdk)
-      - [JavaScript / TypeScript REST SDK Developers Guide](https://learn.microsoft.com/en-us/azure/azure-maps/how-to-dev-guide-js-sdk)
-      - [Java REST SDK Developers Guide](https://learn.microsoft.com/en-us/azure/azure-maps/how-to-dev-guide-java-sdk)
     - Develop with the Web SDK
-      - [Web SDK migration guide](https://learn.microsoft.com/en-us/azure/azure-maps/web-sdk-migration-guide)
       - Map control
         - [Use the Azure Maps map control](https://learn.microsoft.com/en-us/azure/azure-maps/how-to-use-map-control)
         - [Use the Azure Maps npm package](https://learn.microsoft.com/en-us/azure/azure-maps/how-to-use-npm-package)
@@ -148,6 +107,19 @@
         - [Supported data format details](https://learn.microsoft.com/en-us/azure/azure-maps/spatial-io-supported-data-format-details)
       - [Web SDK supported browsers](https://learn.microsoft.com/en-us/azure/azure-maps/supported-browsers)
       - [Best practices](https://learn.microsoft.com/en-us/azure/azure-maps/web-sdk-best-practices)
+    - Develop with the REST APIs
+      - [Search for an address](https://learn.microsoft.com/en-us/azure/azure-maps/how-to-search-for-address)
+      - [Best Practices using Search Service](https://learn.microsoft.com/en-us/azure/azure-maps/how-to-use-best-practices-for-search)
+      - [Best Practices using Route Service](https://learn.microsoft.com/en-us/azure/azure-maps/how-to-use-best-practices-for-routing)
+      - [Create multi-itinerary optimization service](https://learn.microsoft.com/en-us/azure/azure-maps/itinerary-optimization-service)
+      - [Render custom data on static map](https://learn.microsoft.com/en-us/azure/azure-maps/how-to-render-custom-data)
+      - [Request real-time and forecasted weather data](https://learn.microsoft.com/en-us/azure/azure-maps/how-to-request-weather-data)
+      - [Show right attribution](https://learn.microsoft.com/en-us/azure/azure-maps/how-to-show-attribution)
+      - [REST SDK Developer Guide](https://learn.microsoft.com/en-us/azure/azure-maps/rest-sdk-developer-guide)
+      - [C# REST SDK Developers Guide](https://learn.microsoft.com/en-us/azure/azure-maps/how-to-dev-guide-csharp-sdk)
+      - [Python REST SDK Developers Guide](https://learn.microsoft.com/en-us/azure/azure-maps/how-to-dev-guide-py-sdk)
+      - [JavaScript / TypeScript REST SDK Developers Guide](https://learn.microsoft.com/en-us/azure/azure-maps/how-to-dev-guide-js-sdk)
+      - [Java REST SDK Developers Guide](https://learn.microsoft.com/en-us/azure/azure-maps/how-to-dev-guide-java-sdk)
     - Use Azure Maps in Power BI
       - [Convert Map and Filled map visuals](https://learn.microsoft.com/en-us/azure/azure-maps/power-bi-visual-conversion)
       - [The Azure Maps Power BI visual](https://learn.microsoft.com/en-us/azure/azure-maps/power-bi-visual-get-started)
@@ -167,9 +139,44 @@
       - [Power BI Azure Maps Visual Data Residency](https://learn.microsoft.com/en-us/azure/azure-maps/power-bi-visual-data-residency)
       - [Manage access](https://learn.microsoft.com/en-us/azure/azure-maps/power-bi-visual-manage-access)
       - [Use Azure Maps in Power Apps](https://learn.microsoft.com/powerapps/maker/canvas-apps/geospatial-component-map)
+    - Migrate a map app
+      - Migrate from Bing Maps
+        - [Bing Maps migration overview](https://learn.microsoft.com/en-us/azure/azure-maps/migrate-bing-maps-overview)
+        - Migrate Web SDK
+          - [Migrate Web SDK](https://learn.microsoft.com/en-us/azure/azure-maps/migrate-from-bing-maps-web-app)
+          - [Use Copilot to help migrate](https://learn.microsoft.com/en-us/azure/azure-maps/migrate-help-using-copilot)
+        - Migrate REST API
+          - Bing Maps Imagery Services
+            - [Get Imagery Metadata](https://learn.microsoft.com/en-us/azure/azure-maps/migrate-get-imagery-metadata)
+            - [Get a Static Map](https://learn.microsoft.com/en-us/azure/azure-maps/migrate-get-static-map)
+          - Bing Maps Locations Services
+            - [Find a Location by Address](https://learn.microsoft.com/en-us/azure/azure-maps/migrate-find-location-address)
+            - [Find a Location by Point](https://learn.microsoft.com/en-us/azure/azure-maps/migrate-find-location-by-point)
+            - [Find a Location by Query](https://learn.microsoft.com/en-us/azure/azure-maps/migrate-find-location-query)
+          - Bing Maps Routes Services
+            - [Calculate a Route](https://learn.microsoft.com/en-us/azure/azure-maps/migrate-calculate-route)
+            - [Calculate a Truck Route](https://learn.microsoft.com/en-us/azure/azure-maps/migrate-calculate-truck-route)
+          - Bing Maps Spatial Data Services SDS
+            - [Data Source Management](https://learn.microsoft.com/en-us/azure/azure-maps/migrate-sds-data-source-management)
+            - [Geocode Dataflow](https://learn.microsoft.com/en-us/azure/azure-maps/migrate-geocode-dataflow)
+            - [Geodata](https://learn.microsoft.com/en-us/azure/azure-maps/migrate-geodata)
+          - Bing Maps Time Zone Services
+            - [Find Time Zone](https://learn.microsoft.com/en-us/azure/azure-maps/migrate-find-time-zone)
+          - Bing Maps Traffic Services
+            - [Get Traffic Incidents](https://learn.microsoft.com/en-us/azure/azure-maps/migrate-get-traffic-incidents)
+      - Migrate from Google Maps
+        - [Migrate from Google Maps](https://learn.microsoft.com/en-us/azure/azure-maps/migrate-from-google-maps)
+        - [Migrate a web app](https://learn.microsoft.com/en-us/azure/azure-maps/migrate-from-google-maps-web-app)
+        - [Migrate a web service](https://learn.microsoft.com/en-us/azure/azure-maps/migrate-from-google-maps-web-services)
+      - Migrate from previous versions
+        - [Web SDK migration guide](https://learn.microsoft.com/en-us/azure/azure-maps/web-sdk-migration-guide)
+        - [Android SDK migration guide](https://learn.microsoft.com/en-us/azure/azure-maps/android-sdk-migration-guide)
+        - [iOS SDK migration guide](https://learn.microsoft.com/en-us/azure/azure-maps/ios-sdk-migration-guide)
+        - [Migrate Azure Maps Render 1.0 APIs](https://learn.microsoft.com/en-us/azure/azure-maps/migrate-render-v1-api)
+        - [Migrate Azure Maps Search 1.0 APIs](https://learn.microsoft.com/en-us/azure/azure-maps/migrate-search-v1-api)
+        - [Migrate Azure Maps Route 1.0 APIs](https://learn.microsoft.com/en-us/azure/azure-maps/migrate-route-v1-api)
+        - [Migrate Azure Maps Traffic 1.0 APIs](https://learn.microsoft.com/en-us/azure/azure-maps/migrate-traffic-v1-api)
     - [Provide data feedback](https://learn.microsoft.com/en-us/azure/azure-maps/how-to-use-feedback-tool)
-    - [Show right attribution](https://learn.microsoft.com/en-us/azure/azure-maps/how-to-show-attribution)
-    - [Manage consent](https://learn.microsoft.com/en-us/azure/azure-maps/how-to-manage-consent)
   - Reference
     - API and parameter extensions
       - [Vehicle consumption model](https://learn.microsoft.com/en-us/azure/azure-maps/consumption-model)
@@ -191,12 +198,9 @@
     - [Azure CLI](https://learn.microsoft.com/cli/azure/maps)
   - Resources
     - [Azure Maps code samples](https://samples.azuremaps.com/)
-    - [Azure Maps QPS Rate Limits](https://learn.microsoft.com/en-us/azure/azure-maps/azure-maps-qps-rate-limits)
     - [Azure Maps terms of use](https://azure.microsoft.com/support/legal/)
     - [Azure Maps pricing](https://azure.microsoft.com/pricing/details/azure-maps/)
     - [Pricing calculator](https://azure.microsoft.com/pricing/calculator/)
-    - [Understanding Azure Maps Transactions](https://learn.microsoft.com/en-us/azure/azure-maps/understanding-azure-maps-transactions)
-    - [Azure Maps videos](https://learn.microsoft.com/shows/)
     - [Open source projects](https://learn.microsoft.com/en-us/azure/azure-maps/open-source-projects)
     - [Azure Maps glossary](https://learn.microsoft.com/en-us/azure/azure-maps/glossary)
     - [Service updates](https://azure.microsoft.com/updates/)
