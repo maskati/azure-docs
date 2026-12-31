@@ -122,6 +122,9 @@
         - File share assessment
           - [Create a file share assessment](https://learn.microsoft.com/en-us/azure/migrate/create-file-share-assessment)
           - [Review assessment report](https://learn.microsoft.com/en-us/azure/migrate/review-file-share-assessment)
+        - Container Assessments
+          - [Create a container assessment](https://learn.microsoft.com/en-us/azure/migrate/create-container-assessment)
+          - [Review assessment report](https://learn.microsoft.com/en-us/azure/migrate/review-container-assessment)
     - Wave planning
       - [Overview](https://learn.microsoft.com/en-us/azure/migrate/wave-plan-overview)
       - [Configure a wave plan](https://learn.microsoft.com/en-us/azure/migrate/how-to-configure-wave-plan)
@@ -180,7 +183,6 @@
   - How-to
     - [Discover and assess using Azure Private Link](https://learn.microsoft.com/en-us/azure/migrate/discover-and-assess-using-private-endpoints)
     - [Migrate servers to Azure using Private Link](https://learn.microsoft.com/en-us/azure/migrate/migrate-servers-to-azure-using-private-link)
-    - [Simplified experience for Azure Catalyst](https://learn.microsoft.com/en-us/azure/migrate/simplified-experience-for-azure-migrate)
     - Discovery
       - Deploy appliance
         - [Deploy appliance using script](https://learn.microsoft.com/en-us/azure/migrate/deploy-appliance-script)

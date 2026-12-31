@@ -198,7 +198,7 @@
     - [Scale up server capacity](https://learn.microsoft.com/en-us/azure/app-service/manage-scale-up)
     - [Scale out automatically](https://learn.microsoft.com/en-us/azure/app-service/manage-automatic-scaling)
     - [Scale out with rules](https://learn.microsoft.com/azure/azure-monitor/autoscale/autoscale-get-started?toc=/azure/app-service/toc.json)
-    - [Add CDN](https://learn.microsoft.com/en-us/azure/cdn/cdn-add-to-web-app?toc=/azure/cdn/toc.json)
+    - [Add CDN](https://learn.microsoft.com/azure/cdn/cdn-add-to-web-app?toc=/azure/cdn/toc.json)
     - [About high density hosting](https://learn.microsoft.com/en-us/azure/app-service/manage-scale-per-app)
     - [About local cache](https://learn.microsoft.com/en-us/azure/app-service/overview-local-cache)
   - Authentication
